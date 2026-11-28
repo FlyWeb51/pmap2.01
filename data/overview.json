@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:05:38.683Z",
+  "generatedAt": "2026-11-28T16:53:30.428Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -697,7 +697,7 @@
         },
         {
           "atLeast": 14.5,
-          "pct": 7
+          "pct": 6.5
         },
         {
           "atLeast": 15,
@@ -788,7 +788,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-28T07:49:15.525Z"
+    "fetchedAt": "2026-11-28T16:53:30.288Z"
   },
   "markets": {
     "blueWave": null,
@@ -1766,16 +1766,16 @@
     ]
   },
   "movers": {
-    "updated": "2026-11-28T07:49:15.534Z",
+    "updated": "2026-11-28T16:53:30.301Z",
     "day": [],
     "week": [
       {
         "key": "H-LA-05",
         "name": "LA-5",
         "type": "House",
-        "now": 4.6,
-        "ch1": -0.1,
-        "ch7": -2.3,
+        "now": 3.7,
+        "ch1": -0.8,
+        "ch7": -3.4,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
         "thirdParty": false
@@ -1795,9 +1795,9 @@
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 7.8,
-        "ch1": -0.5,
-        "ch7": 1.4,
+        "now": 7,
+        "ch1": -0.4,
+        "ch7": 1.2,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
         "thirdParty": false
@@ -2099,7 +2099,7 @@
       "holder": "D",
       "incumbent": "Cleo Fields",
       "favored": "R",
-      "prob": 92
+      "prob": 93
     }
   ],
   "flipCounts": {
@@ -2112,16 +2112,16 @@
   },
   "tossups": [
     {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 8
-    },
-    {
       "id": "NH-01",
       "holder": "D",
       "incumbent": "Chris Pappas",
       "dPct": 93
+    },
+    {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "dPct": 7
     },
     {
       "id": "NY-19",
@@ -2136,12 +2136,6 @@
       "dPct": 95
     },
     {
-      "id": "LA-05",
-      "holder": "R",
-      "incumbent": "Julia Letlow",
-      "dPct": 5
-    },
-    {
       "id": "CA-49",
       "holder": "D",
       "incumbent": "Mike Levin",
@@ -2151,6 +2145,12 @@
       "id": "TX-32",
       "holder": "D",
       "incumbent": "Julie Johnson",
+      "dPct": 4
+    },
+    {
+      "id": "LA-05",
+      "holder": "R",
+      "incumbent": "Julia Letlow",
       "dPct": 4
     },
     {
@@ -2203,7 +2203,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-11-28T07:49:15.538Z",
+    "kalshiUpdated": "2026-11-28T16:53:30.308Z",
     "nytUpdated": "2026-11-28T08:05:38.195Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
