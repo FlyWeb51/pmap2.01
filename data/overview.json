@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:42:17.725Z",
+  "generatedAt": "2026-11-29T21:28:28.171Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -653,7 +653,7 @@
         },
         {
           "atLeast": 7,
-          "pct": 99
+          "pct": 98.5
         },
         {
           "atLeast": 8,
@@ -689,7 +689,7 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 69.5
+          "pct": 71.5
         },
         {
           "atLeast": 14.4,
@@ -776,7 +776,7 @@
         },
         {
           "atLeast": 266,
-          "pct": 2
+          "pct": 1
         },
         {
           "atLeast": 270,
@@ -788,7 +788,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:24:23.709Z"
+    "fetchedAt": "2026-11-29T21:28:28.033Z"
   },
   "markets": {
     "blueWave": null,
@@ -1766,29 +1766,29 @@
     ]
   },
   "movers": {
-    "updated": "2026-11-29T13:24:23.720Z",
+    "updated": "2026-11-29T21:28:28.044Z",
     "day": [],
     "week": [
-      {
-        "key": "H-LA-05",
-        "name": "LA-5",
-        "type": "House",
-        "now": 4,
-        "ch1": 0.3,
-        "ch7": -2.1,
-        "dem": "Pat Moore",
-        "rep": "Gabe Firment",
-        "thirdParty": false
-      },
       {
         "key": "H-MN-01",
         "name": "MN-1",
         "type": "House",
         "now": 98.7,
         "ch1": -0.1,
-        "ch7": 1.8,
+        "ch7": 2.2,
         "dem": "Jake Johnson",
         "rep": "Brad Finstad",
+        "thirdParty": false
+      },
+      {
+        "key": "H-LA-05",
+        "name": "LA-5",
+        "type": "House",
+        "now": 4.4,
+        "ch1": 0.7,
+        "ch7": -1.7,
+        "dem": "Pat Moore",
+        "rep": "Gabe Firment",
         "thirdParty": false
       }
     ]
@@ -2101,16 +2101,16 @@
   },
   "tossups": [
     {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 7
-    },
-    {
       "id": "NH-01",
       "holder": "D",
       "incumbent": "Chris Pappas",
       "dPct": 93
+    },
+    {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "dPct": 7
     },
     {
       "id": "NY-19",
@@ -2192,7 +2192,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-11-29T13:24:23.725Z",
+    "kalshiUpdated": "2026-11-29T21:28:28.052Z",
     "nytUpdated": "2026-11-29T20:42:17.231Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
