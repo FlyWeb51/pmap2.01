@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:28:28.171Z",
+  "generatedAt": "2026-11-30T02:57:59.397Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -788,7 +788,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-29T21:28:28.033Z"
+    "fetchedAt": "2026-11-30T02:57:59.277Z"
   },
   "markets": {
     "blueWave": null,
@@ -1766,16 +1766,28 @@
     ]
   },
   "movers": {
-    "updated": "2026-11-29T21:28:28.044Z",
-    "day": [],
+    "updated": "2026-11-30T02:57:59.288Z",
+    "day": [
+      {
+        "key": "H-LA-06",
+        "name": "LA-6",
+        "type": "House",
+        "now": 6,
+        "ch1": -1,
+        "ch7": -1.5,
+        "dem": "Chauna Banks",
+        "rep": "Blake Miguez",
+        "thirdParty": false
+      }
+    ],
     "week": [
       {
         "key": "H-MN-01",
         "name": "MN-1",
         "type": "House",
         "now": 98.7,
-        "ch1": -0.1,
-        "ch7": 2.2,
+        "ch1": 0,
+        "ch7": 1.9,
         "dem": "Jake Johnson",
         "rep": "Brad Finstad",
         "thirdParty": false
@@ -1785,10 +1797,21 @@
         "name": "LA-5",
         "type": "House",
         "now": 4.4,
-        "ch1": 0.7,
+        "ch1": 0.6,
         "ch7": -1.7,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
+        "thirdParty": false
+      },
+      {
+        "key": "H-LA-06",
+        "name": "LA-6",
+        "type": "House",
+        "now": 6,
+        "ch1": -1,
+        "ch7": -1.5,
+        "dem": "Chauna Banks",
+        "rep": "Blake Miguez",
         "thirdParty": false
       }
     ]
@@ -2088,7 +2111,7 @@
       "holder": "D",
       "incumbent": "Cleo Fields",
       "favored": "R",
-      "prob": 93
+      "prob": 94
     }
   ],
   "flipCounts": {
@@ -2107,16 +2130,16 @@
       "dPct": 93
     },
     {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 7
-    },
-    {
       "id": "NY-19",
       "holder": "D",
       "incumbent": "Josh Riley",
       "dPct": 94
+    },
+    {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "dPct": 6
     },
     {
       "id": "MI-08",
@@ -2192,7 +2215,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-11-29T21:28:28.052Z",
+    "kalshiUpdated": "2026-11-30T02:57:59.294Z",
     "nytUpdated": "2026-11-29T20:42:17.231Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
