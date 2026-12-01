@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:39:27.791Z",
+  "generatedAt": "2026-12-01T04:16:09.632Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -689,15 +689,15 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 72
+          "pct": 78.5
         },
         {
           "atLeast": 14.4,
-          "pct": 14
+          "pct": 16
         },
         {
           "atLeast": 14.5,
-          "pct": 9
+          "pct": 10
         },
         {
           "atLeast": 15,
@@ -772,7 +772,7 @@
         },
         {
           "atLeast": 262,
-          "pct": 6
+          "pct": 5.5
         },
         {
           "atLeast": 266,
@@ -788,7 +788,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-30T13:40:33.806Z"
+    "fetchedAt": "2026-12-01T04:16:09.510Z"
   },
   "markets": {
     "blueWave": null,
@@ -1766,17 +1766,28 @@
     ]
   },
   "movers": {
-    "updated": "2026-11-30T13:40:33.815Z",
+    "updated": "2026-12-01T04:16:09.520Z",
     "day": [
       {
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 5.9,
-        "ch1": -1.1,
-        "ch7": -0.7,
+        "now": 8.3,
+        "ch1": 2.3,
+        "ch7": 1.7,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
+        "thirdParty": false
+      },
+      {
+        "key": "H-LA-05",
+        "name": "LA-5",
+        "type": "House",
+        "now": 5.6,
+        "ch1": 1.2,
+        "ch7": 2.3,
+        "dem": "Pat Moore",
+        "rep": "Gabe Firment",
         "thirdParty": false
       }
     ],
@@ -1785,11 +1796,22 @@
         "key": "H-LA-05",
         "name": "LA-5",
         "type": "House",
-        "now": 4.4,
-        "ch1": 0,
-        "ch7": 1.1,
+        "now": 5.6,
+        "ch1": 1.2,
+        "ch7": 2.3,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
+        "thirdParty": false
+      },
+      {
+        "key": "H-LA-06",
+        "name": "LA-6",
+        "type": "House",
+        "now": 8.3,
+        "ch1": 2.3,
+        "ch7": 1.7,
+        "dem": "Chauna Banks",
+        "rep": "Blake Miguez",
         "thirdParty": false
       }
     ]
@@ -2045,14 +2067,6 @@
     },
     {
       "chamber": "House",
-      "id": "MN-01",
-      "holder": "R",
-      "incumbent": "Brad Finstad",
-      "favored": "D",
-      "prob": 99
-    },
-    {
-      "chamber": "House",
       "id": "VA-01",
       "holder": "R",
       "incumbent": "Robert J. Wittman",
@@ -2066,6 +2080,14 @@
       "incumbent": "Bryan Steil",
       "favored": "D",
       "prob": 99
+    },
+    {
+      "chamber": "House",
+      "id": "MN-01",
+      "holder": "R",
+      "incumbent": "Brad Finstad",
+      "favored": "D",
+      "prob": 98
     },
     {
       "chamber": "House",
@@ -2089,7 +2111,7 @@
       "holder": "D",
       "incumbent": "Cleo Fields",
       "favored": "R",
-      "prob": 94
+      "prob": 92
     }
   ],
   "flipCounts": {
@@ -2101,6 +2123,12 @@
     "govDtoR": 0
   },
   "tossups": [
+    {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "dPct": 8
+    },
     {
       "id": "NH-01",
       "holder": "D",
@@ -2114,9 +2142,9 @@
       "dPct": 94
     },
     {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
+      "id": "LA-05",
+      "holder": "R",
+      "incumbent": "Julia Letlow",
       "dPct": 6
     },
     {
@@ -2130,12 +2158,6 @@
       "holder": "D",
       "incumbent": "Mike Levin",
       "dPct": 96
-    },
-    {
-      "id": "LA-05",
-      "holder": "R",
-      "incumbent": "Julia Letlow",
-      "dPct": 4
     },
     {
       "id": "TX-32",
@@ -2193,7 +2215,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-11-30T13:40:33.819Z",
+    "kalshiUpdated": "2026-12-01T04:16:09.526Z",
     "nytUpdated": "2026-12-01T02:39:27.417Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
