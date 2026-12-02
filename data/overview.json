@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:54:00.492Z",
+  "generatedAt": "2026-12-02T18:17:51.547Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -669,7 +669,7 @@
         },
         {
           "atLeast": 11,
-          "pct": 98.5
+          "pct": 98
         },
         {
           "atLeast": 12,
@@ -685,15 +685,15 @@
         },
         {
           "atLeast": 14,
-          "pct": 96
+          "pct": 96.5
         },
         {
           "atLeast": 14.2,
-          "pct": 57.5
+          "pct": 54
         },
         {
           "atLeast": 14.4,
-          "pct": 3
+          "pct": 5
         },
         {
           "atLeast": 14.5,
@@ -772,7 +772,7 @@
         },
         {
           "atLeast": 262,
-          "pct": 5
+          "pct": 6.5
         },
         {
           "atLeast": 266,
@@ -788,7 +788,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-01T23:12:49.690Z"
+    "fetchedAt": "2026-12-02T18:17:51.425Z"
   },
   "markets": {
     "blueWave": null,
@@ -1766,15 +1766,15 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-01T23:12:49.703Z",
+    "updated": "2026-12-02T18:17:51.435Z",
     "day": [
       {
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 4.3,
-        "ch1": -4,
-        "ch7": -4.1,
+        "now": 3.2,
+        "ch1": -5.1,
+        "ch7": -5.2,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
         "thirdParty": false
@@ -1783,11 +1783,22 @@
         "key": "H-LA-05",
         "name": "LA-5",
         "type": "House",
-        "now": 3.6,
-        "ch1": -2,
-        "ch7": -2.1,
+        "now": 3.1,
+        "ch1": -2.5,
+        "ch7": -2.6,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
+        "thirdParty": false
+      },
+      {
+        "key": "H-MN-01",
+        "name": "MN-1",
+        "type": "House",
+        "now": 99.5,
+        "ch1": 1.1,
+        "ch7": 1.2,
+        "dem": "Jake Johnson",
+        "rep": "Brad Finstad",
         "thirdParty": false
       }
     ],
@@ -1796,9 +1807,9 @@
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 4.3,
-        "ch1": -4,
-        "ch7": -4.1,
+        "now": 3.2,
+        "ch1": -5.1,
+        "ch7": -5.2,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
         "thirdParty": false
@@ -1807,11 +1818,22 @@
         "key": "H-LA-05",
         "name": "LA-5",
         "type": "House",
-        "now": 3.6,
-        "ch1": -2,
-        "ch7": -2.1,
+        "now": 3.1,
+        "ch1": -2.5,
+        "ch7": -2.6,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
+        "thirdParty": false
+      },
+      {
+        "key": "H-MN-01",
+        "name": "MN-1",
+        "type": "House",
+        "now": 99.5,
+        "ch1": 1.1,
+        "ch7": 1.2,
+        "dem": "Jake Johnson",
+        "rep": "Brad Finstad",
         "thirdParty": false
       }
     ]
@@ -1878,6 +1900,14 @@
       "id": "MI-10",
       "holder": "R",
       "incumbent": "John James",
+      "favored": "D",
+      "prob": 100
+    },
+    {
+      "chamber": "House",
+      "id": "MN-01",
+      "holder": "R",
+      "incumbent": "Brad Finstad",
       "favored": "D",
       "prob": 100
     },
@@ -2067,14 +2097,6 @@
     },
     {
       "chamber": "House",
-      "id": "MN-01",
-      "holder": "R",
-      "incumbent": "Brad Finstad",
-      "favored": "D",
-      "prob": 99
-    },
-    {
-      "chamber": "House",
       "id": "VA-01",
       "holder": "R",
       "incumbent": "Robert J. Wittman",
@@ -2103,7 +2125,7 @@
       "holder": "D",
       "incumbent": "Cleo Fields",
       "favored": "R",
-      "prob": 96
+      "prob": 97
     },
     {
       "chamber": "House",
@@ -2148,22 +2170,22 @@
       "dPct": 96
     },
     {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 4
-    },
-    {
       "id": "TX-32",
       "holder": "D",
       "incumbent": "Julie Johnson",
       "dPct": 4
     },
     {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "dPct": 3
+    },
+    {
       "id": "LA-05",
       "holder": "R",
       "incumbent": "Julia Letlow",
-      "dPct": 4
+      "dPct": 3
     },
     {
       "id": "VA-10",
@@ -2215,7 +2237,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-01T23:12:49.710Z",
+    "kalshiUpdated": "2026-12-02T18:17:51.442Z",
     "nytUpdated": "2026-12-02T03:05:38.665Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
