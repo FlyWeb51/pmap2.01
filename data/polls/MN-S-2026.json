@@ -1,7 +1,7 @@
 {
   "raceId": "MN-S-2026",
-  "count": 39,
-  "updated_at": "2026-12-03T07:51:24.308Z",
+  "count": 40,
+  "updated_at": "2026-12-03T14:16:35.157Z",
   "polls": [
     {
       "pollster": "Research Co.",
@@ -30,7 +30,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.4495
+      "weight": 0.4467
     },
     {
       "pollster": "Research Co. In average",
@@ -58,7 +58,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.4495
+      "weight": 0.4467
     },
     {
       "pollster": "AtlasIntel",
@@ -87,7 +87,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.9476
+      "weight": 0.9418
     },
     {
       "pollster": "Survey 160",
@@ -116,10 +116,38 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.7829
+      "weight": 0.7781
     },
     {
-      "pollster": "InsiderAdvantage missed 2024 by 1.9 pts In average",
+      "pollster": "Research Co. Not in average",
+      "endDate": "2026-11-01",
+      "fieldDates": "2026-11-01 this poll",
+      "sampleSize": 450,
+      "population": "LV",
+      "partisan": null,
+      "results": [
+        {
+          "candidate": "Peggy Flanagan (D)",
+          "party": "D",
+          "pct": 48,
+          "percentage": 48
+        },
+        {
+          "candidate": "Michele Tafoya (R)",
+          "party": "R",
+          "pct": 43,
+          "percentage": 43
+        }
+      ],
+      "sourceUrl": null,
+      "foundOn": [
+        "https://pollingsource.com/senate/MN"
+      ],
+      "reviewStatus": "auto",
+      "weight": 0.4467
+    },
+    {
+      "pollster": "InsiderAdvantage missed 2024 by 1.9 pts Not in average",
       "endDate": "2026-10-30",
       "fieldDates": "October 29–30, 2026",
       "sampleSize": 1200,
@@ -146,10 +174,10 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.3504
+      "weight": 0.3483
     },
     {
-      "pollster": "KSTP/SurveyUSA missed 2024 by 3.2 pts In average",
+      "pollster": "KSTP/SurveyUSA missed 2024 by 3.2 pts Not in average",
       "endDate": "2026-10-28",
       "fieldDates": "October 24–28, 2026",
       "sampleSize": 714,
@@ -175,7 +203,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.5162
+      "weight": 0.513
     },
     {
       "pollster": "SurveyUSA",
@@ -216,7 +244,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.5162
+      "weight": 0.513
     },
     {
       "pollster": "New York Times/Siena University missed 2024 by 3.1 pts Not in average",
@@ -245,7 +273,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.5059
+      "weight": 0.5027
     },
     {
       "pollster": "The New York Times/Siena University",
@@ -274,7 +302,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.5059
+      "weight": 0.5027
     },
     {
       "pollster": "Victory Insights R-sponsored Not in average",
@@ -304,7 +332,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.2906
+      "weight": 0.2888
     },
     {
       "pollster": "Rasmussen Reports missed 2024 by 2.1 pts Not in average",
@@ -333,7 +361,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.2825
+      "weight": 0.2808
     },
     {
       "pollster": "Trafalgar Group R-sponsored missed 2024 by 1.8 pts Not in average",
@@ -363,7 +391,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.235
+      "weight": 0.2335
     },
     {
       "pollster": "KSTP/SurveyUSA missed 2024 by 3.2 pts Not in average",
@@ -392,7 +420,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.3577
+      "weight": 0.3555
     },
     {
       "pollster": "SurveyUSA",
@@ -433,7 +461,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.3577
+      "weight": 0.3555
     },
     {
       "pollster": "Rasmussen Reports missed 2024 by 2.1 pts First choice only, not in average",
@@ -462,7 +490,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.174
+      "weight": 0.1729
     },
     {
       "pollster": "Morning Consult missed 2024 by 4.0 pts Not in average",
@@ -493,7 +521,7 @@
       ],
       "reviewStatus": "auto",
       "sponsors": "The Daily Agenda",
-      "weight": 0.1692
+      "weight": 0.1682
     },
     {
       "pollster": "Mason-Dixon Polling & Strategy First choice only, not in average",
@@ -524,7 +552,7 @@
       ],
       "reviewStatus": "auto",
       "sponsors": "KARE 11 | Minnesota Star Tribune",
-      "weight": 0.3364
+      "weight": 0.3343
     },
     {
       "pollster": "Daily Agenda/Morning Consult First choice only, not in average",
@@ -552,7 +580,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.3385
+      "weight": 0.3364
     },
     {
       "pollster": "Star Tribune/Mason-Dixon Not in average",
@@ -580,7 +608,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.3364
+      "weight": 0.3343
     },
     {
       "pollster": "GQR",
@@ -611,7 +639,7 @@
       ],
       "reviewStatus": "auto",
       "sponsors": "Senate Majority PAC",
-      "weight": 0.1569
+      "weight": 0.156
     },
     {
       "pollster": "GQR D-sponsored First choice only, not in average",
@@ -639,7 +667,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1569
+      "weight": 0.156
     },
     {
       "pollster": "Big Data Poll First choice only, not in average",
@@ -670,7 +698,7 @@
       ],
       "reviewStatus": "auto",
       "sponsors": "Public Polling Project",
-      "weight": 0.1262
+      "weight": 0.1254
     },
     {
       "pollster": "InsiderAdvantage missed 2024 by 1.9 pts First choice only, not in average",
@@ -700,7 +728,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1712
+      "weight": 0.1702
     },
     {
       "pollster": "SurveyUSA",
@@ -730,7 +758,7 @@
       ],
       "reviewStatus": "auto",
       "sponsors": "KSTP-TV Minneapolis",
-      "weight": 0.1872
+      "weight": 0.1861
     },
     {
       "pollster": "co/efficient",
@@ -760,7 +788,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1032
+      "weight": 0.1026
     },
     {
       "pollster": "co/efficient",
@@ -789,7 +817,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.2065,
+      "weight": 0.2052,
       "otherMatchup": true
     },
     {
@@ -819,7 +847,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1788
+      "weight": 0.1777
     },
     {
       "pollster": "Quantus Insights",
@@ -849,7 +877,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0855
+      "weight": 0.085
     },
     {
       "pollster": "TIPP Insights",
@@ -892,7 +920,7 @@
       ],
       "reviewStatus": "auto",
       "sponsors": "League of American Workers",
-      "weight": 0.0914
+      "weight": 0.0909
     },
     {
       "pollster": "SurveyUSA",
@@ -920,7 +948,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1213
+      "weight": 0.1206
     },
     {
       "pollster": "Deep Root Analytics",
@@ -949,7 +977,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0412
+      "weight": 0.0409
     },
     {
       "pollster": "KTSP/SurveyUSA",
@@ -978,7 +1006,7 @@
         "https://pollingsource.com/senate/MN"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0941
+      "weight": 0.0935
     },
     {
       "pollster": "SurveyUSA",
@@ -1008,7 +1036,7 @@
       ],
       "reviewStatus": "auto",
       "sponsors": "KSTP-TV Minneapolis",
-      "weight": 0.0941
+      "weight": 0.0935
     },
     {
       "pollster": "Mason-Dixon Polling & Research, Inc.",
@@ -1037,7 +1065,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0215,
+      "weight": 0.0214,
       "otherMatchup": true
     },
     {
