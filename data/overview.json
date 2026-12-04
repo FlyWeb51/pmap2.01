@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:03:36.849Z",
+  "generatedAt": "2026-12-04T10:15:54.632Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -24,10 +24,10 @@
       "tiltR": 7,
       "R": 213
     },
-    "expectedD": 237,
-    "expectedR": 198,
-    "kalshiMarkets": 78,
-    "netD": 24
+    "expectedD": 236,
+    "expectedR": 199,
+    "kalshiMarkets": 77,
+    "netD": 23
   },
   "senate": {
     "current": {
@@ -689,7 +689,7 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 65
+          "pct": 66.5
         },
         {
           "atLeast": 14.4,
@@ -716,7 +716,7 @@
     "houseSeatsD": {
       "event": "KXDHOUSEWON-26NOV03",
       "title": "How many House seats will Democrats win in the Midterms?",
-      "median": 260.1,
+      "median": 260,
       "ladder": [
         {
           "atLeast": 210,
@@ -772,7 +772,7 @@
         },
         {
           "atLeast": 262,
-          "pct": 4.5
+          "pct": 4
         },
         {
           "atLeast": 266,
@@ -788,12 +788,12 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-03T19:59:25.524Z"
+    "fetchedAt": "2026-12-04T10:15:54.526Z"
   },
   "markets": {
     "blueWave": null,
     "popVoteMarginD": 14.3,
-    "houseSeatsD": 260.1,
+    "houseSeatsD": 260,
     "senateSeatsWonD": null
   },
   "governors": [
@@ -1765,26 +1765,15 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-03T19:59:25.532Z",
+    "updated": "2026-12-04T10:15:54.536Z",
     "day": [
-      {
-        "key": "H-LA-06",
-        "name": "LA-6",
-        "type": "House",
-        "now": 5.3,
-        "ch1": 2.1,
-        "ch7": -3,
-        "dem": "Chauna Banks",
-        "rep": "Blake Miguez",
-        "thirdParty": false
-      },
       {
         "key": "H-LA-05",
         "name": "LA-5",
         "type": "House",
-        "now": 2,
-        "ch1": -1.1,
-        "ch7": -2.7,
+        "now": 2.1,
+        "ch1": -1,
+        "ch7": -2.6,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
         "thirdParty": false
@@ -1795,9 +1784,9 @@
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 5.3,
-        "ch1": 2.1,
-        "ch7": -3,
+        "now": 3.6,
+        "ch1": 0.4,
+        "ch7": -4.7,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
         "thirdParty": false
@@ -1806,9 +1795,9 @@
         "key": "H-LA-05",
         "name": "LA-5",
         "type": "House",
-        "now": 2,
-        "ch1": -1.1,
-        "ch7": -2.7,
+        "now": 2.1,
+        "ch1": -1,
+        "ch7": -2.6,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
         "thirdParty": false
@@ -1877,14 +1866,6 @@
       "id": "MI-10",
       "holder": "R",
       "incumbent": "John James",
-      "favored": "D",
-      "prob": 100
-    },
-    {
-      "chamber": "House",
-      "id": "MN-01",
-      "holder": "R",
-      "incumbent": "Brad Finstad",
       "favored": "D",
       "prob": 100
     },
@@ -2098,24 +2079,24 @@
     },
     {
       "chamber": "House",
-      "id": "TX-32",
+      "id": "LA-06",
       "holder": "D",
-      "incumbent": "Julie Johnson",
+      "incumbent": "Cleo Fields",
       "favored": "R",
       "prob": 96
     },
     {
       "chamber": "House",
-      "id": "LA-06",
+      "id": "TX-32",
       "holder": "D",
-      "incumbent": "Cleo Fields",
+      "incumbent": "Julie Johnson",
       "favored": "R",
-      "prob": 95
+      "prob": 96
     }
   ],
   "flipCounts": {
     "houseDtoR": 3,
-    "houseRtoD": 25,
+    "houseRtoD": 24,
     "senateDtoR": 0,
     "senateRtoD": 9,
     "govRtoD": 6,
@@ -2135,12 +2116,6 @@
       "dPct": 94
     },
     {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 5
-    },
-    {
       "id": "MI-08",
       "holder": "D",
       "incumbent": "Kristen McDonald Rivet",
@@ -2156,6 +2131,12 @@
       "id": "TX-32",
       "holder": "D",
       "incumbent": "Julie Johnson",
+      "dPct": 4
+    },
+    {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
       "dPct": 4
     },
     {
@@ -2214,7 +2195,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-03T19:59:25.536Z",
+    "kalshiUpdated": "2026-12-04T10:15:54.541Z",
     "nytUpdated": "2026-12-04T08:03:36.318Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
