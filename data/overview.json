@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:03:43.363Z",
+  "generatedAt": "2026-12-05T10:42:09.669Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -633,7 +633,7 @@
     "housePopVoteMarginD": {
       "event": "KXHOUSEPOPVOTEMARGIND-26NOV03",
       "title": "2026 Midterms: House popular vote margin of victory? (Directional)",
-      "median": 14.3,
+      "median": 14.2,
       "ladder": [
         {
           "atLeast": 2,
@@ -689,15 +689,15 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 79.5
+          "pct": 74.5
         },
         {
           "atLeast": 14.3,
-          "pct": 26
+          "pct": 25
         },
         {
           "atLeast": 14.4,
-          "pct": 12.5
+          "pct": 11.5
         },
         {
           "atLeast": 14.5,
@@ -792,11 +792,11 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-05T02:05:40.633Z"
+    "fetchedAt": "2026-12-05T10:42:09.544Z"
   },
   "markets": {
     "blueWave": null,
-    "popVoteMarginD": 14.3,
+    "popVoteMarginD": 14.2,
     "houseSeatsD": 260,
     "senateSeatsWonD": null
   },
@@ -1769,27 +1769,15 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-05T02:05:40.646Z",
-    "day": [
-      {
-        "key": "H-LA-06",
-        "name": "LA-6",
-        "type": "House",
-        "now": 3.8,
-        "ch1": -1.5,
-        "ch7": -4,
-        "dem": "Chauna Banks",
-        "rep": "Blake Miguez",
-        "thirdParty": false
-      }
-    ],
+    "updated": "2026-12-05T10:42:09.555Z",
+    "day": [],
     "week": [
       {
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
         "now": 3.8,
-        "ch1": -1.5,
+        "ch1": 0.2,
         "ch7": -4,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
@@ -1800,7 +1788,7 @@
         "name": "LA-5",
         "type": "House",
         "now": 1.6,
-        "ch1": -0.4,
+        "ch1": -0.5,
         "ch7": -3,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
@@ -2199,7 +2187,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-05T02:05:40.653Z",
+    "kalshiUpdated": "2026-12-05T10:42:09.560Z",
     "nytUpdated": "2026-12-05T08:03:42.801Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
