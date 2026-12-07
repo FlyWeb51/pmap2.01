@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:36:35.842Z",
+  "generatedAt": "2026-12-07T08:58:51.909Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -669,7 +669,7 @@
         },
         {
           "atLeast": 11,
-          "pct": 97.5
+          "pct": 98.5
         },
         {
           "atLeast": 12,
@@ -689,7 +689,7 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 65.5
+          "pct": 66
         },
         {
           "atLeast": 14.3,
@@ -697,7 +697,7 @@
         },
         {
           "atLeast": 14.4,
-          "pct": 4
+          "pct": 3
         },
         {
           "atLeast": 14.5,
@@ -792,7 +792,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-07T00:14:10.243Z"
+    "fetchedAt": "2026-12-07T08:58:51.809Z"
   },
   "markets": {
     "blueWave": null,
@@ -1769,28 +1769,16 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-07T00:14:10.251Z",
-    "day": [
-      {
-        "key": "H-LA-06",
-        "name": "LA-6",
-        "type": "House",
-        "now": 2.3,
-        "ch1": -1.4,
-        "ch7": -3.7,
-        "dem": "Chauna Banks",
-        "rep": "Blake Miguez",
-        "thirdParty": false
-      }
-    ],
+    "updated": "2026-12-07T08:58:51.815Z",
+    "day": [],
     "week": [
       {
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 2.3,
-        "ch1": -1.4,
-        "ch7": -3.7,
+        "now": 3.1,
+        "ch1": 0.1,
+        "ch7": -2.9,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
         "thirdParty": false
@@ -1799,9 +1787,9 @@
         "key": "H-LA-05",
         "name": "LA-5",
         "type": "House",
-        "now": 1.6,
-        "ch1": 0.1,
-        "ch7": -2.8,
+        "now": 1.7,
+        "ch1": -0.7,
+        "ch7": -2.7,
         "dem": "Pat Moore",
         "rep": "Gabe Firment",
         "thirdParty": false
@@ -2075,19 +2063,19 @@
     },
     {
       "chamber": "House",
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "favored": "R",
-      "prob": 98
-    },
-    {
-      "chamber": "House",
       "id": "PA-08",
       "holder": "R",
       "incumbent": "Robert P. Bresnahan, Jr.",
       "favored": "D",
       "prob": 98
+    },
+    {
+      "chamber": "House",
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "favored": "R",
+      "prob": 97
     },
     {
       "chamber": "House",
@@ -2138,6 +2126,12 @@
       "dPct": 4
     },
     {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "dPct": 3
+    },
+    {
       "id": "VA-10",
       "holder": "D",
       "incumbent": "Suhas Subramanyam",
@@ -2160,12 +2154,6 @@
       "holder": "D",
       "incumbent": "George Whitesides",
       "dPct": 98
-    },
-    {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 2
     },
     {
       "id": "NY-18",
@@ -2199,7 +2187,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-07T00:14:10.255Z",
+    "kalshiUpdated": "2026-12-07T08:58:51.819Z",
     "nytUpdated": "2026-12-07T08:36:35.459Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
