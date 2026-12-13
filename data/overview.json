@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:42:03.787Z",
+  "generatedAt": "2026-12-13T15:02:25.842Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -26,7 +26,7 @@
     },
     "expectedD": 236,
     "expectedR": 199,
-    "kalshiMarkets": 77,
+    "kalshiMarkets": 75,
     "netD": 23
   },
   "senate": {
@@ -632,7 +632,7 @@
     "housePopVoteMarginD": {
       "event": "KXHOUSEPOPVOTEMARGIND-26NOV03",
       "title": "2026 Midterms: House popular vote margin of victory? (Directional)",
-      "median": 14.2,
+      "median": 14.3,
       "ladder": [
         {
           "atLeast": 2,
@@ -688,15 +688,15 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 80
+          "pct": 89
         },
         {
           "atLeast": 14.3,
-          "pct": 18
+          "pct": 12
         },
         {
           "atLeast": 14.4,
-          "pct": 11
+          "pct": 1
         },
         {
           "atLeast": 14.5,
@@ -716,87 +716,12 @@
         }
       ]
     },
-    "houseSeatsD": {
-      "event": "KXDHOUSEWON-26NOV03",
-      "title": "How many House seats will Democrats win in the Midterms?",
-      "median": 260,
-      "ladder": [
-        {
-          "atLeast": 210,
-          "pct": 97
-        },
-        {
-          "atLeast": 214,
-          "pct": 99
-        },
-        {
-          "atLeast": 218,
-          "pct": 99
-        },
-        {
-          "atLeast": 222,
-          "pct": 99
-        },
-        {
-          "atLeast": 226,
-          "pct": 99
-        },
-        {
-          "atLeast": 230,
-          "pct": 99
-        },
-        {
-          "atLeast": 234,
-          "pct": 99
-        },
-        {
-          "atLeast": 238,
-          "pct": 99
-        },
-        {
-          "atLeast": 242,
-          "pct": 99
-        },
-        {
-          "atLeast": 246,
-          "pct": 99
-        },
-        {
-          "atLeast": 250,
-          "pct": 98
-        },
-        {
-          "atLeast": 254,
-          "pct": 99
-        },
-        {
-          "atLeast": 258,
-          "pct": 98
-        },
-        {
-          "atLeast": 262,
-          "pct": 3.5
-        },
-        {
-          "atLeast": 266,
-          "pct": 1
-        },
-        {
-          "atLeast": 270,
-          "pct": 2
-        },
-        {
-          "atLeast": 274,
-          "pct": 1
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-13T01:36:24.780Z"
+    "fetchedAt": "2026-12-13T15:02:25.720Z"
   },
   "markets": {
     "blueWave": null,
-    "popVoteMarginD": 14.2,
-    "houseSeatsD": 260,
+    "popVoteMarginD": 14.3,
+    "houseSeatsD": null,
     "senateSeatsWonD": null
   },
   "governors": [
@@ -1766,17 +1691,17 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-13T01:36:24.788Z",
+    "updated": "2026-12-13T15:02:25.730Z",
     "day": [
       {
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
         "now": 4.9,
-        "ch1": 1.9,
-        "ch7": 1.2,
-        "dem": "Chauna Banks",
-        "rep": "Blake Miguez",
+        "ch1": 2.4,
+        "ch7": 1.9,
+        "dem": null,
+        "rep": null,
         "thirdParty": false
       }
     ],
@@ -1786,10 +1711,10 @@
         "name": "LA-6",
         "type": "House",
         "now": 4.9,
-        "ch1": 1.9,
-        "ch7": 1.2,
-        "dem": "Chauna Banks",
-        "rep": "Blake Miguez",
+        "ch1": 2.4,
+        "ch7": 1.9,
+        "dem": null,
+        "rep": null,
         "thirdParty": false
       }
     ]
@@ -2074,18 +1999,10 @@
       "incumbent": "Julie Johnson",
       "favored": "R",
       "prob": 96
-    },
-    {
-      "chamber": "House",
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "favored": "R",
-      "prob": 95
     }
   ],
   "flipCounts": {
-    "houseDtoR": 3,
+    "houseDtoR": 2,
     "houseRtoD": 24,
     "senateDtoR": 0,
     "senateRtoD": 9,
@@ -2104,12 +2021,6 @@
       "holder": "D",
       "incumbent": "Josh Riley",
       "dPct": 94
-    },
-    {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 5
     },
     {
       "id": "MI-08",
@@ -2160,12 +2071,6 @@
       "dPct": 98
     },
     {
-      "id": "LA-05",
-      "holder": "R",
-      "incumbent": "Julia Letlow",
-      "dPct": 2
-    },
-    {
       "id": "PA-08",
       "holder": "R",
       "incumbent": "Robert P. Bresnahan, Jr.",
@@ -2182,10 +2087,22 @@
       "holder": "R",
       "incumbent": "Celeste Maloy",
       "dPct": 2
+    },
+    {
+      "id": "TX-35",
+      "holder": "D",
+      "incumbent": "Greg Casar",
+      "dPct": 98
+    },
+    {
+      "id": "IA-01",
+      "holder": "R",
+      "incumbent": "Mariannette Miller-Meeks",
+      "dPct": 99
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-13T01:36:24.795Z",
+    "kalshiUpdated": "2026-12-13T15:02:25.735Z",
     "nytUpdated": "2026-12-13T04:42:03.474Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
