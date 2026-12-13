@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:46:45.235Z",
+  "generatedAt": "2026-12-13T01:36:24.885Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -692,7 +692,7 @@
         },
         {
           "atLeast": 14.3,
-          "pct": 17.5
+          "pct": 18
         },
         {
           "atLeast": 14.4,
@@ -775,7 +775,7 @@
         },
         {
           "atLeast": 262,
-          "pct": 4
+          "pct": 3.5
         },
         {
           "atLeast": 266,
@@ -791,7 +791,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-12T09:39:54.525Z"
+    "fetchedAt": "2026-12-13T01:36:24.780Z"
   },
   "markets": {
     "blueWave": null,
@@ -1766,15 +1766,15 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-12T09:39:54.534Z",
+    "updated": "2026-12-13T01:36:24.788Z",
     "day": [
       {
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 2.5,
-        "ch1": -1.7,
-        "ch7": -1.3,
+        "now": 4.9,
+        "ch1": 1.9,
+        "ch7": 1.2,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
         "thirdParty": false
@@ -1785,9 +1785,9 @@
         "key": "H-LA-06",
         "name": "LA-6",
         "type": "House",
-        "now": 2.5,
-        "ch1": -1.7,
-        "ch7": -1.3,
+        "now": 4.9,
+        "ch1": 1.9,
+        "ch7": 1.2,
         "dem": "Chauna Banks",
         "rep": "Blake Miguez",
         "thirdParty": false
@@ -2061,14 +2061,6 @@
     },
     {
       "chamber": "House",
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "favored": "R",
-      "prob": 98
-    },
-    {
-      "chamber": "House",
       "id": "PA-08",
       "holder": "R",
       "incumbent": "Robert P. Bresnahan, Jr.",
@@ -2082,6 +2074,14 @@
       "incumbent": "Julie Johnson",
       "favored": "R",
       "prob": 96
+    },
+    {
+      "chamber": "House",
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "favored": "R",
+      "prob": 95
     }
   ],
   "flipCounts": {
@@ -2104,6 +2104,12 @@
       "holder": "D",
       "incumbent": "Josh Riley",
       "dPct": 94
+    },
+    {
+      "id": "LA-06",
+      "holder": "D",
+      "incumbent": "Cleo Fields",
+      "dPct": 5
     },
     {
       "id": "MI-08",
@@ -2134,12 +2140,6 @@
       "holder": "D",
       "incumbent": "André Carson",
       "dPct": 97
-    },
-    {
-      "id": "LA-06",
-      "holder": "D",
-      "incumbent": "Cleo Fields",
-      "dPct": 3
     },
     {
       "id": "NY-22",
@@ -2185,7 +2185,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-12T09:39:54.539Z",
+    "kalshiUpdated": "2026-12-13T01:36:24.795Z",
     "nytUpdated": "2026-12-12T09:46:44.813Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
