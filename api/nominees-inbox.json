@@ -1,6 +1,6 @@
 {
   "_help": "Auto-fetched nominee candidates awaiting human review. Move verified entries into api/nominees.json. Surname fragments are fuzzy on purpose - check that each one matches exactly one candidate in that seat's FEC field before promoting it.",
-  "_generated": "2026-12-07T22:28:23.647Z",
+  "_generated": "2026-12-15T06:06:13.572Z",
   "_source": "https://pollingsource.com/primaries/<ST>",
   "states": {
     "AL": {
@@ -109,7 +109,7 @@
       "primaryDate": "May 16 \n 2026",
       "completed": true,
       "districtsSeen": 6,
-      "seatsParsed": 4
+      "seatsParsed": 6
     },
     "ME": {
       "primaryDate": "Jun 9 \n 2026",
@@ -392,8 +392,8 @@
     },
     "AL-07": {
       "nominees": [
-        "SEWELL",
-        "AKIN"
+        "AKIN",
+        "SEWELL"
       ],
       "primaryDate": "May 19 \n 2026",
       "completed": true,
@@ -1311,8 +1311,8 @@
     },
     "CO-04": {
       "nominees": [
-        "LAUBACHER",
-        "BOEBERT"
+        "BOEBERT",
+        "LAUBACHER"
       ],
       "primaryDate": "Jun 30 \n 2026",
       "completed": true,
@@ -2618,6 +2618,24 @@
     "LA-04": {
       "nominees": [
         "JOHNSON"
+      ],
+      "primaryDate": "May 16 \n 2026",
+      "completed": true,
+      "alreadyLive": null,
+      "changed": true
+    },
+    "LA-05": {
+      "nominees": [
+        "FIRMENT"
+      ],
+      "primaryDate": "May 16 \n 2026",
+      "completed": true,
+      "alreadyLive": null,
+      "changed": true
+    },
+    "LA-06": {
+      "nominees": [
+        "MIGUEZ"
       ],
       "primaryDate": "May 16 \n 2026",
       "completed": true,
