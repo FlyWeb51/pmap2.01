@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:16:47.034Z",
+  "generatedAt": "2026-12-18T20:31:41.410Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -688,15 +688,15 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 86
+          "pct": 86.5
         },
         {
           "atLeast": 14.3,
-          "pct": 7
+          "pct": 7.5
         },
         {
           "atLeast": 14.4,
-          "pct": 3.5
+          "pct": 3
         },
         {
           "atLeast": 14.5,
@@ -716,7 +716,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-18T15:46:03.482Z"
+    "fetchedAt": "2026-12-18T20:31:41.261Z"
   },
   "markets": {
     "blueWave": null,
@@ -1678,9 +1678,21 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-18T15:46:03.493Z",
+    "updated": "2026-12-18T20:31:41.275Z",
     "day": [],
-    "week": []
+    "week": [
+      {
+        "key": "H-LA-06",
+        "name": "LA-6",
+        "type": "House",
+        "now": 4.9,
+        "ch1": 0,
+        "ch7": 1.9,
+        "dem": null,
+        "rep": null,
+        "thirdParty": false
+      }
+    ]
   },
   "flips": [
     {
@@ -2065,7 +2077,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-18T15:46:03.498Z",
+    "kalshiUpdated": "2026-12-18T20:31:41.281Z",
     "nytUpdated": "2026-12-18T13:02:03.970Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
