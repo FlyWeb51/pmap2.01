@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:18:15.294Z",
+  "generatedAt": "2026-12-26T19:44:49.744Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -26,7 +26,7 @@
     },
     "expectedD": 220,
     "expectedR": 215,
-    "kalshiMarkets": 16,
+    "kalshiMarkets": 14,
     "netD": 7
   },
   "senate": {
@@ -39,8 +39,8 @@
       "D": 34,
       "R": 31
     },
-    "expectedD": 51,
-    "expectedR": 49,
+    "expectedD": 50,
+    "expectedR": 50,
     "dNetNeeded": 4,
     "races": [
       {
@@ -62,24 +62,6 @@
         }
       },
       {
-        "state": "MN",
-        "name": "Minnesota",
-        "incumbent": "Tina Smith",
-        "holder": "D",
-        "special": false,
-        "kalshiD": 0.9990000000000001,
-        "nyt": {
-          "averageMargin": 5.9,
-          "averagePolls": 6,
-          "latest": {
-            "pollster": "AtlasIntel",
-            "endDate": "2026-11-01",
-            "margin": 2.3999999999999986
-          },
-          "source": "NYT"
-        }
-      },
-      {
         "state": "MS",
         "name": "Mississippi",
         "incumbent": "Cindy Hyde-Smith",
@@ -94,42 +76,6 @@
             "endDate": "2026-10-22"
           },
           "source": "site"
-        }
-      },
-      {
-        "state": "GA",
-        "name": "Georgia",
-        "incumbent": "Jon Ossoff",
-        "holder": "D",
-        "special": false,
-        "kalshiD": 0.9990000000000001,
-        "nyt": {
-          "averageMargin": 7.7,
-          "averagePolls": 2,
-          "latest": {
-            "pollster": "Research Co.",
-            "endDate": "2026-11-02",
-            "margin": 10
-          },
-          "source": "NYT"
-        }
-      },
-      {
-        "state": "OH",
-        "name": "Ohio",
-        "incumbent": "Jon Husted",
-        "holder": "R",
-        "special": true,
-        "kalshiD": 0.9990000000000001,
-        "nyt": {
-          "averageMargin": 3,
-          "averagePolls": 10,
-          "latest": {
-            "pollster": "Emerson College",
-            "endDate": "2026-11-01",
-            "margin": -2.5
-          },
-          "source": "NYT"
         }
       },
       {
@@ -463,6 +409,24 @@
         }
       },
       {
+        "state": "MN",
+        "name": "Minnesota",
+        "incumbent": "Tina Smith",
+        "holder": "D",
+        "special": false,
+        "kalshiD": null,
+        "nyt": {
+          "averageMargin": 5.9,
+          "averagePolls": 6,
+          "latest": {
+            "pollster": "AtlasIntel",
+            "endDate": "2026-11-01",
+            "margin": 2.3999999999999986
+          },
+          "source": "NYT"
+        }
+      },
+      {
         "state": "WY",
         "name": "Wyoming",
         "incumbent": "Cynthia M. Lummis",
@@ -525,6 +489,24 @@
         }
       },
       {
+        "state": "GA",
+        "name": "Georgia",
+        "incumbent": "Jon Ossoff",
+        "holder": "D",
+        "special": false,
+        "kalshiD": null,
+        "nyt": {
+          "averageMargin": 7.7,
+          "averagePolls": 2,
+          "latest": {
+            "pollster": "Research Co.",
+            "endDate": "2026-11-02",
+            "margin": 10
+          },
+          "source": "NYT"
+        }
+      },
+      {
         "state": "NE",
         "name": "Nebraska",
         "incumbent": "Pete Ricketts",
@@ -538,6 +520,24 @@
             "pollster": "GrayHouse",
             "endDate": "2026-11-01",
             "margin": -4
+          },
+          "source": "NYT"
+        }
+      },
+      {
+        "state": "OH",
+        "name": "Ohio",
+        "incumbent": "Jon Husted",
+        "holder": "R",
+        "special": true,
+        "kalshiD": null,
+        "nyt": {
+          "averageMargin": 3,
+          "averagePolls": 10,
+          "latest": {
+            "pollster": "Emerson College",
+            "endDate": "2026-11-01",
+            "margin": -2.5
           },
           "source": "NYT"
         }
@@ -685,11 +685,11 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 94
+          "pct": 93.5
         },
         {
           "atLeast": 14.3,
-          "pct": 18.5
+          "pct": 18
         },
         {
           "atLeast": 14.4,
@@ -713,7 +713,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T15:19:32.829Z"
+    "fetchedAt": "2026-12-26T19:44:49.606Z"
   },
   "markets": {
     "blueWave": null,
@@ -722,6 +722,17 @@
     "senateSeatsWonD": null
   },
   "governors": [
+    {
+      "state": "MD",
+      "name": "Maryland",
+      "kalshiD": 0.993,
+      "holder": "D",
+      "incumbent": "Wes Moore",
+      "flip": false,
+      "dem": "Wes Moore",
+      "rep": "Dan Cox",
+      "poll": null
+    },
     {
       "state": "AK",
       "name": "Alaska",
@@ -738,26 +749,6 @@
           "pollster": "AtlasIntel",
           "endDate": "2026-11-01",
           "margin": 17.5
-        },
-        "source": "NYT"
-      }
-    },
-    {
-      "state": "CT",
-      "name": "Connecticut",
-      "kalshiD": 0.998,
-      "holder": "D",
-      "incumbent": "Ned Lamont",
-      "flip": false,
-      "dem": "Ned Lamont",
-      "rep": "Ryan Fazio",
-      "poll": {
-        "averageMargin": 13,
-        "averagePolls": 1,
-        "latest": {
-          "pollster": "University of New Hampshire",
-          "endDate": "2026-10-31",
-          "margin": 13
         },
         "source": "NYT"
       }
@@ -818,7 +809,7 @@
         "expected": 14.1,
         "pollMargin": 5.8,
         "overUnder": -8.3,
-        "kalshiD": 0.9990000000000001
+        "kalshiD": null
       },
       {
         "state": "IL",
@@ -896,7 +887,7 @@
         "expected": 7.7,
         "pollMargin": 8.6,
         "overUnder": 0.9,
-        "kalshiD": 0.9990000000000001
+        "kalshiD": null
       },
       {
         "state": "NM",
@@ -935,7 +926,7 @@
         "expected": -1.3,
         "pollMargin": 3.1,
         "overUnder": 4.4,
-        "kalshiD": 0.9990000000000001
+        "kalshiD": null
       },
       {
         "state": "RI",
@@ -1057,7 +1048,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-26T15:19:32.838Z",
+    "updated": "2026-12-26T19:44:49.617Z",
     "day": [],
     "week": []
   },
@@ -1119,26 +1110,10 @@
       "prob": 100
     },
     {
-      "chamber": "Senate",
-      "id": "OH",
-      "holder": "R",
-      "incumbent": "Jon Husted",
-      "favored": "D",
-      "prob": 100
-    },
-    {
       "chamber": "House",
       "id": "AZ-06",
       "holder": "R",
       "incumbent": "Juan Ciscomani",
-      "favored": "D",
-      "prob": 99
-    },
-    {
-      "chamber": "House",
-      "id": "IA-01",
-      "holder": "R",
-      "incumbent": "Mariannette Miller-Meeks",
       "favored": "D",
       "prob": 99
     },
@@ -1153,9 +1128,9 @@
   ],
   "flipCounts": {
     "houseDtoR": 1,
-    "houseRtoD": 7,
+    "houseRtoD": 6,
     "senateDtoR": 0,
-    "senateRtoD": 3,
+    "senateRtoD": 2,
     "govRtoD": 1,
     "govDtoR": 0
   },
@@ -1165,12 +1140,6 @@
       "holder": "R",
       "incumbent": "Celeste Maloy",
       "dPct": 2
-    },
-    {
-      "id": "IA-01",
-      "holder": "R",
-      "incumbent": "Mariannette Miller-Meeks",
-      "dPct": 99
     },
     {
       "id": "AZ-06",
@@ -1252,7 +1221,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-26T15:19:32.844Z",
+    "kalshiUpdated": "2026-12-26T19:44:49.624Z",
     "nytUpdated": "2026-12-26T13:28:15.478Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
