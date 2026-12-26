@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:05:37.294Z",
+  "generatedAt": "2026-12-26T23:08:12.786Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -24,10 +24,10 @@
       "tiltR": 7,
       "R": 213
     },
-    "expectedD": 220,
-    "expectedR": 215,
-    "kalshiMarkets": 14,
-    "netD": 7
+    "expectedD": 219,
+    "expectedR": 216,
+    "kalshiMarkets": 13,
+    "netD": 6
   },
   "senate": {
     "current": {
@@ -685,11 +685,11 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 93.5
+          "pct": 94
         },
         {
           "atLeast": 14.3,
-          "pct": 18
+          "pct": 19
         },
         {
           "atLeast": 14.4,
@@ -713,7 +713,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T19:44:49.606Z"
+    "fetchedAt": "2026-12-26T23:08:12.656Z"
   },
   "markets": {
     "blueWave": null,
@@ -723,15 +723,24 @@
   },
   "governors": [
     {
-      "state": "MD",
-      "name": "Maryland",
-      "kalshiD": 0.993,
+      "state": "CO",
+      "name": "Colorado",
+      "kalshiD": 0.987,
       "holder": "D",
-      "incumbent": "Wes Moore",
+      "incumbent": "Jared Polis",
       "flip": false,
-      "dem": "Wes Moore",
-      "rep": "Dan Cox",
-      "poll": null
+      "dem": "Phil Weiser",
+      "rep": "Victor Marx",
+      "poll": {
+        "averageMargin": 15,
+        "averagePolls": 1,
+        "latest": {
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": 15
+        },
+        "source": "NYT"
+      }
     },
     {
       "state": "AK",
@@ -749,6 +758,46 @@
           "pollster": "AtlasIntel",
           "endDate": "2026-11-01",
           "margin": 17.5
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "kalshiD": 0.998,
+      "holder": "D",
+      "incumbent": "Ned Lamont",
+      "flip": false,
+      "dem": "Ned Lamont",
+      "rep": "Ryan Fazio",
+      "poll": {
+        "averageMargin": 13,
+        "averagePolls": 1,
+        "latest": {
+          "pollster": "University of New Hampshire",
+          "endDate": "2026-10-31",
+          "margin": 13
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "AZ",
+      "name": "Arizona",
+      "kalshiD": 0.9990000000000001,
+      "holder": "D",
+      "incumbent": "Katie Hobbs",
+      "flip": false,
+      "dem": "Katie Hobbs",
+      "rep": "Andy Biggs",
+      "poll": {
+        "averageMargin": 5.7,
+        "averagePolls": 2,
+        "latest": {
+          "pollster": "GrayHouse",
+          "endDate": "2026-10-29",
+          "margin": 5
         },
         "source": "NYT"
       }
@@ -1048,7 +1097,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-26T19:44:49.617Z",
+    "updated": "2026-12-26T23:08:12.666Z",
     "day": [],
     "week": []
   },
@@ -1067,14 +1116,6 @@
       "holder": "D",
       "incumbent": "Jared F. Golden",
       "favored": "R",
-      "prob": 100
-    },
-    {
-      "chamber": "House",
-      "id": "MI-10",
-      "holder": "R",
-      "incumbent": "John James",
-      "favored": "D",
       "prob": 100
     },
     {
@@ -1128,7 +1169,7 @@
   ],
   "flipCounts": {
     "houseDtoR": 1,
-    "houseRtoD": 6,
+    "houseRtoD": 5,
     "senateDtoR": 0,
     "senateRtoD": 2,
     "govRtoD": 1,
@@ -1212,16 +1253,10 @@
       "holder": "D",
       "incumbent": "Dave Min",
       "dPct": 100
-    },
-    {
-      "id": "MI-10",
-      "holder": "R",
-      "incumbent": "John James",
-      "dPct": 100
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-26T19:44:49.624Z",
+    "kalshiUpdated": "2026-12-26T23:08:12.672Z",
     "nytUpdated": "2026-12-26T22:05:36.582Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
