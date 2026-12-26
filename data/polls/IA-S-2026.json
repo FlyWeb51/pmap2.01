@@ -1,64 +1,35 @@
 {
   "raceId": "IA-S-2026",
-  "count": 61,
-  "updated_at": "2026-12-26T13:28:15.787Z",
+  "count": 57,
+  "updated_at": "2026-12-26T17:18:15.117Z",
   "polls": [
     {
-      "pollster": "New York Times/Siena University missed 2024 by 3.1 pts Not in average",
+      "pollster": "New York Times/Siena University",
       "endDate": "2026-11-01",
       "fieldDates": "October 26 – November 1, 2026",
       "sampleSize": 705,
-      "population": "LV",
+      "population": null,
       "partisan": null,
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 48,
-          "percentage": 48
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 47,
           "percentage": 47
-        }
-      ],
-      "sourceUrl": null,
-      "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
-      ],
-      "reviewStatus": "auto",
-      "weight": 0.3289
-    },
-    {
-      "pollster": "NY Times/Siena missed 2024 by 3.1 pts In average",
-      "endDate": "2026-11-01",
-      "fieldDates": "2026-11-01 this poll",
-      "sampleSize": 705,
-      "population": "LV",
-      "partisan": null,
-      "results": [
+        },
         {
           "candidate": "Josh Turek (D)",
           "party": "D",
           "pct": 48,
           "percentage": 48
-        },
-        {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 47,
-          "percentage": 47
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.3289
+      "weight": 0.2786
     },
     {
       "pollster": "AtlasIntel",
@@ -87,7 +58,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.4325
+      "weight": 0.4309
     },
     {
       "pollster": "The New York Times/Siena University",
@@ -116,7 +87,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.3289
+      "weight": 0.3277
     },
     {
       "pollster": "GrayHouse",
@@ -151,42 +122,41 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.2968
+      "weight": 0.2957
     },
     {
-      "pollster": "Rasmussen Reports missed 2024 by 2.1 pts Not in average",
+      "pollster": "Rasmussen Reports",
       "endDate": "2026-10-31",
       "fieldDates": "October 27–31, 2026",
       "sampleSize": 901,
-      "population": "LV",
+      "population": null,
       "partisan": "R",
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 46,
-          "percentage": 46
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 47,
           "percentage": 47
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 46,
+          "percentage": 46
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1817
+      "weight": 0.1539
     },
     {
-      "pollster": "YouGov Not in average",
+      "pollster": "YouGov",
       "endDate": "2026-10-29",
       "fieldDates": "October 26–29, 2026",
-      "sampleSize": 2020,
+      "sampleSize": 2016,
       "population": "LV",
       "partisan": null,
       "results": [
@@ -206,14 +176,13 @@
       "sourceUrl": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261026_lv.pdf",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.5169
+      "weight": 0.515
     },
     {
-      "pollster": "co/efficient R-sponsored Not in average",
+      "pollster": "co/efficient",
       "endDate": "2026-10-28",
       "fieldDates": "October 28, 2026",
       "sampleSize": 1020,
@@ -221,29 +190,28 @@
       "partisan": "R",
       "results": [
         {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 46,
-          "percentage": 46
-        },
-        {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 48,
           "percentage": 48
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 46,
+          "percentage": 46
         }
       ],
       "sourceUrl": "https://battlegrounds.coefficient.org/ia/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1804
+      "weight": 0.1797
     },
     {
-      "pollster": "Echelon Insights R-sponsored missed 2024 by 1.9 pts Not in average",
+      "pollster": "Echelon Insights",
       "endDate": "2026-10-23",
       "fieldDates": "October 16–23, 2026",
       "sampleSize": 403,
@@ -261,19 +229,24 @@
           "party": "R",
           "pct": 43,
           "percentage": 43
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 7,
+          "percentage": 7
         }
       ],
       "sourceUrl": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.101
+      "weight": 0.1006
     },
     {
-      "pollster": "InsiderAdvantage missed 2024 by 1.9 pts Not in average",
+      "pollster": "InsiderAdvantage",
       "endDate": "2026-10-22",
       "fieldDates": "October 21–22, 2026",
       "sampleSize": 1200,
@@ -281,29 +254,34 @@
       "partisan": "R",
       "results": [
         {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 45,
-          "percentage": 45
-        },
-        {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 47,
           "percentage": 47
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 45.5,
+          "percentage": 45.5
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 3.1,
+          "percentage": 3.1
         }
       ],
       "sourceUrl": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1703
+      "weight": 0.1697
     },
     {
-      "pollster": "co/efficient R-sponsored Not in average",
+      "pollster": "co/efficient",
       "endDate": "2026-10-19",
       "fieldDates": "October 15–19, 2026",
       "sampleSize": 863,
@@ -311,29 +289,34 @@
       "partisan": "R",
       "results": [
         {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 48,
+          "percentage": 48
+        },
+        {
           "candidate": "Josh Turek (D)",
           "party": "D",
           "pct": 45,
           "percentage": 45
         },
         {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 48,
-          "percentage": 48
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 2,
+          "percentage": 2
         }
       ],
       "sourceUrl": "https://battlegrounds.coefficient.org/ia/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1347
+      "weight": 0.1343
     },
     {
-      "pollster": "Trafalgar Group R-sponsored missed 2024 by 1.8 pts Not in average",
+      "pollster": "Trafalgar Group",
       "endDate": "2026-10-15",
       "fieldDates": "October 13–15, 2026",
       "sampleSize": 1094,
@@ -341,83 +324,59 @@
       "partisan": "R",
       "results": [
         {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 44,
-          "percentage": 44
-        },
-        {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 46,
-          "percentage": 46
+          "pct": 45.9,
+          "percentage": 45.9
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 44.2,
+          "percentage": 44.2
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 3.5,
+          "percentage": 3.5
         }
       ],
       "sourceUrl": "https://www.thetrafalgargroup.org/news/ia-senate-gen-1017/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1383
+      "weight": 0.1378
     },
     {
-      "pollster": "GS Strategy Group/ New River Strategies R-sponsored Not in average",
+      "pollster": "GS Strategy Group/ New River Strategies",
       "endDate": "2026-10-13",
       "fieldDates": "October 9–13, 2026",
       "sampleSize": 602,
-      "population": "LV",
+      "population": null,
       "partisan": "D",
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 46,
-          "percentage": 46
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 44,
           "percentage": 44
-        }
-      ],
-      "sourceUrl": null,
-      "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
-      ],
-      "reviewStatus": "auto",
-      "weight": 0.098
-    },
-    {
-      "pollster": "Cook Political Report missed 2024 by 3.9 pts In average",
-      "endDate": "2026-10-13",
-      "fieldDates": "2026-10-13",
-      "sampleSize": 602,
-      "population": "LV",
-      "partisan": null,
-      "results": [
+        },
         {
-          "candidate": "Turek (D)",
+          "candidate": "Josh Turek (D)",
           "party": "D",
           "pct": 46,
           "percentage": 46
-        },
-        {
-          "candidate": "Hinson (R)",
-          "party": "R",
-          "pct": 44,
-          "percentage": 44
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1959
+      "weight": 0.083
     },
     {
       "pollster": "New River Strategies/GS Strategy Group",
@@ -452,10 +411,10 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1959
+      "weight": 0.1952
     },
     {
-      "pollster": "YouGov First choice only, not in average",
+      "pollster": "YouGov",
       "endDate": "2026-10-12",
       "fieldDates": "October 6–12, 2026",
       "sampleSize": 2245,
@@ -478,73 +437,70 @@
       "sourceUrl": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261006_lv.pdf",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.349
+      "weight": 0.3477
     },
     {
-      "pollster": "NPA Polling Not in average",
+      "pollster": "NPA Polling",
       "endDate": "2026-10-12",
       "fieldDates": "October 8–12, 2026",
       "sampleSize": 678,
-      "population": "LV",
+      "population": null,
       "partisan": null,
       "results": [
+        {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 47,
+          "percentage": 47
+        },
         {
           "candidate": "Josh Turek (D)",
           "party": "D",
           "pct": 44,
           "percentage": 44
-        },
-        {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 47,
-          "percentage": 47
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.2032
+      "weight": 0.1721
     },
     {
-      "pollster": "National Public Affairs R-sponsored First choice only, not in average",
+      "pollster": "National Public Affairs",
       "endDate": "2026-10-12",
-      "fieldDates": "2026-10-12",
+      "fieldDates": "2026-10-08 to 2026-10-12",
       "sampleSize": 678,
       "population": "LV",
       "partisan": "R",
+      "sponsors": "God, Family, & Country PAC",
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 47,
-          "percentage": 47
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 48,
           "percentage": 48
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 47,
+          "percentage": 47
         }
       ],
       "sourceUrl": "https://backend.natpublicaffairs.com/media/Iowa_General_Election_Memo_101526.3.pdf",
       "foundOn": [
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "sponsors": "God, Family, & Country PAC",
-      "weight": 0.1016
+      "weight": 0.1012
     },
     {
-      "pollster": "Marist University First choice only, not in average",
+      "pollster": "Marist University",
       "endDate": "2026-10-11",
       "fieldDates": "October 8–11, 2026",
       "sampleSize": 1100,
@@ -567,14 +523,42 @@
       "sourceUrl": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-october-2026/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.2529
+      "weight": 0.252
     },
     {
-      "pollster": "Emerson College missed 2024 by 2.7 pts First choice only, not in average",
+      "pollster": "Marist University",
+      "endDate": "2026-10-11",
+      "fieldDates": "2026-10-08 to 2026-10-11",
+      "sampleSize": 1100,
+      "population": "RV",
+      "partisan": null,
+      "sponsors": null,
+      "results": [
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 51,
+          "percentage": 51
+        },
+        {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 44,
+          "percentage": 44
+        }
+      ],
+      "sourceUrl": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-october-2026/",
+      "foundOn": [
+        "https://www.nytimes.com/interactive/polls/latest-polls.html"
+      ],
+      "reviewStatus": "auto",
+      "weight": 0.2268
+    },
+    {
+      "pollster": "Emerson College",
       "endDate": "2026-10-06",
       "fieldDates": "October 5–6, 2026",
       "sampleSize": 650,
@@ -582,65 +566,76 @@
       "partisan": null,
       "results": [
         {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 46.6,
+          "percentage": 46.6
+        },
+        {
           "candidate": "Josh Turek (D)",
           "party": "D",
           "pct": 45,
           "percentage": 45
         },
         {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 47,
-          "percentage": 47
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 1.5,
+          "percentage": 1.5
         }
       ],
       "sourceUrl": "https://emersoncollegepolling.com/iowa-2026-poll-u-s-senate-race-tightens-sand-maintains-edge-for-governor/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
       "sponsors": "Nexstar",
-      "weight": 0.1732
+      "weight": 0.1726
     },
     {
-      "pollster": "SSRS First choice only, not in average",
+      "pollster": "SSRS",
       "endDate": "2026-10-05",
       "fieldDates": "September 29 – October 5, 2026",
       "sampleSize": 801,
-      "population": "LV",
+      "population": null,
       "partisan": null,
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 43,
-          "percentage": 43
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 45,
           "percentage": 45
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 43,
+          "percentage": 43
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1879
+      "weight": 0.1591
     },
     {
-      "pollster": "CNN missed 2024 by 2.9 pts Not in average",
+      "pollster": "CNN/SSRS",
       "endDate": "2026-10-05",
-      "fieldDates": "2026-10-05 this poll",
+      "fieldDates": "2026-09-29 to 2026-10-05",
       "sampleSize": 801,
       "population": "LV",
       "partisan": null,
+      "sponsors": null,
       "results": [
+        {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 45,
+          "percentage": 45
+        },
         {
           "candidate": "Josh Turek (D)",
           "party": "D",
@@ -648,50 +643,21 @@
           "percentage": 43
         },
         {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 45,
-          "percentage": 45
-        }
-      ],
-      "sourceUrl": null,
-      "foundOn": [
-        "https://pollingsource.com/senate/IA"
-      ],
-      "reviewStatus": "auto",
-      "weight": 0.1879
-    },
-    {
-      "pollster": "CNN/SSRS Not in average",
-      "endDate": "2026-10-05",
-      "fieldDates": "2026-10-05 this poll",
-      "sampleSize": 801,
-      "population": "LV",
-      "partisan": null,
-      "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 43,
-          "percentage": 43
-        },
-        {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 45,
-          "percentage": 45
+          "candidate": "Neither (NON)",
+          "party": null,
+          "pct": 8,
+          "percentage": 8
         }
       ],
       "sourceUrl": "https://edition.cnn.com/2026/10/08/politics/cnn-polls-ohio-iowa-senate-governor-midterms",
       "foundOn": [
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1879
+      "weight": 0.1872
     },
     {
-      "pollster": "Suffolk University First choice only, not in average",
+      "pollster": "Suffolk University",
       "endDate": "2026-10-04",
       "fieldDates": "October 1–4, 2026",
       "sampleSize": 500,
@@ -707,47 +673,51 @@
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 44,
-          "percentage": 44
+          "pct": 43.6,
+          "percentage": 43.6
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 2.2,
+          "percentage": 2.2
         }
       ],
       "sourceUrl": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/other-states#collapse-October-7-2026-Iowa-Governor-and-US-Senate-and-Bellwether",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1451
+      "weight": 0.1445
     },
     {
-      "pollster": "New York Times/Siena University missed 2024 by 3.1 pts First choice only, not in average",
+      "pollster": "New York Times/Siena University",
       "endDate": "2026-10-01",
       "fieldDates": "September 22 – October 1, 2026",
       "sampleSize": 606,
-      "population": "LV",
+      "population": null,
       "partisan": null,
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 47,
-          "percentage": 47
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 48,
           "percentage": 48
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 47,
+          "percentage": 47
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.149
+      "weight": 0.1262
     },
     {
       "pollster": "The New York Times/Siena University",
@@ -776,39 +746,38 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.149
+      "weight": 0.1484
     },
     {
-      "pollster": "Rasmussen Reports missed 2024 by 2.1 pts First choice only, not in average",
+      "pollster": "Rasmussen Reports",
       "endDate": "2026-09-30",
       "fieldDates": "September 28–30, 2026",
       "sampleSize": 1048,
-      "population": "LV",
+      "population": null,
       "partisan": "R",
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 47,
-          "percentage": 47
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 43,
           "percentage": 43
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 47,
+          "percentage": 47
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0957
+      "weight": 0.0811
     },
     {
-      "pollster": "Quantus Insights R-sponsored First choice only, not in average",
+      "pollster": "Quantus Insights",
       "endDate": "2026-09-29",
       "fieldDates": "September 28–29, 2026",
       "sampleSize": 738,
@@ -816,29 +785,28 @@
       "partisan": "R",
       "results": [
         {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 46,
-          "percentage": 46
-        },
-        {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 47,
-          "percentage": 47
+          "pct": 51.2,
+          "percentage": 51.2
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 48.8,
+          "percentage": 48.8
         }
       ],
       "sourceUrl": "https://quantusinsights.org/f/quantus-insights-hinson-holds-narrow-edge-in-iowa-senate-race",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0785
+      "weight": 0.0782
     },
     {
-      "pollster": "Beacon Research/ Shaw & Co. Research missed 2024 by 2.3 pts First choice only, not in average",
+      "pollster": "Beacon Research/Shaw & Company Research",
       "endDate": "2026-09-28",
       "fieldDates": "September 24–28, 2026",
       "sampleSize": 1008,
@@ -861,12 +829,11 @@
       "sourceUrl": "https://www.foxnews.com/politics/fox-news-poll-turek-hinson-close-iowa-senate-race",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
       "sponsors": "Fox News",
-      "weight": 0.0896
+      "weight": 0.0893
     },
     {
       "pollster": "Big Data (I)",
@@ -894,10 +861,10 @@
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1025
+      "weight": 0.1021
     },
     {
-      "pollster": "InsiderAdvantage missed 2024 by 1.9 pts First choice only, not in average",
+      "pollster": "InsiderAdvantage",
       "endDate": "2026-09-23",
       "fieldDates": "September 22–23, 2026",
       "sampleSize": 1200,
@@ -907,24 +874,29 @@
         {
           "candidate": "Josh Turek (D)",
           "party": "D",
-          "pct": 47,
-          "percentage": 47
+          "pct": 47.4,
+          "percentage": 47.4
         },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 46,
-          "percentage": 46
+          "pct": 45.7,
+          "percentage": 45.7
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 1.6,
+          "percentage": 1.6
         }
       ],
       "sourceUrl": "https://insideradvantage.com/ia-topline-tabs/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0871
+      "weight": 0.0868
     },
     {
       "pollster": "Marist University",
@@ -950,11 +922,10 @@
       "sourceUrl": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-september-2026/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1369
+      "weight": 0.1364
     },
     {
       "pollster": "Trafalgar Group",
@@ -965,26 +936,31 @@
       "partisan": "R",
       "results": [
         {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 42,
-          "percentage": 42
-        },
-        {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 44,
           "percentage": 44
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 42.1,
+          "percentage": 42.1
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 3.4,
+          "percentage": 3.4
         }
       ],
       "sourceUrl": "https://www.thetrafalgargroup.org/news/ia-senate-0918/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.074
+      "weight": 0.0737
     },
     {
       "pollster": "co/efficient",
@@ -995,26 +971,31 @@
       "partisan": "R",
       "results": [
         {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 46,
+          "percentage": 46
+        },
+        {
           "candidate": "Josh Turek (D)",
           "party": "D",
           "pct": 42,
           "percentage": 42
         },
         {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 46,
-          "percentage": 46
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 2,
+          "percentage": 2
         }
       ],
       "sourceUrl": "https://battlegrounds.coefficient.org/ia/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0617
+      "weight": 0.0615
     },
     {
       "pollster": "co/efficient",
@@ -1043,11 +1024,11 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1234,
+      "weight": 0.1229,
       "otherMatchup": true
     },
     {
-      "pollster": "Cygnal R-sponsored",
+      "pollster": "Cygnal Political",
       "endDate": "2026-09-11",
       "fieldDates": "September 9–11, 2026",
       "sampleSize": 500,
@@ -1057,33 +1038,66 @@
         {
           "candidate": "Josh Turek (D)",
           "party": "D",
-          "pct": 43,
-          "percentage": 43
+          "pct": 42.9,
+          "percentage": 42.9
         },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 43,
-          "percentage": 43
+          "pct": 42.9,
+          "percentage": 42.9
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 3.6,
+          "percentage": 3.6
         }
       ],
       "sourceUrl": "https://itrfoundation.org/new-poll-iowa-voters-support-supermajority-requirement-to-raise-income-taxes/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
       "sponsors": "Iowans for Tax Relief Foundation",
-      "weight": 0.0426
+      "weight": 0.0425
     },
     {
       "pollster": "Rasmussen Reports",
       "endDate": "2026-09-10",
       "fieldDates": "September 8–10, 2026",
       "sampleSize": 1031,
-      "population": "LV",
+      "population": null,
       "partisan": "R",
+      "results": [
+        {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 40,
+          "percentage": 40
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 45,
+          "percentage": 45
+        }
+      ],
+      "sourceUrl": null,
+      "foundOn": [
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
+      ],
+      "reviewStatus": "auto",
+      "weight": 0.0507
+    },
+    {
+      "pollster": "YouGov",
+      "endDate": "2026-09-08",
+      "fieldDates": "September 3 – 8, 2026",
+      "sampleSize": 2127,
+      "population": "LV",
+      "partisan": null,
       "results": [
         {
           "candidate": "Josh Turek (D)",
@@ -1094,25 +1108,26 @@
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 40,
-          "percentage": 40
+          "pct": 43,
+          "percentage": 43
         }
       ],
-      "sourceUrl": null,
+      "sourceUrl": "https://d3nkl3psvxxpe9.cloudfront.net/documents/iowa_election_20260903.pdf",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0598
+      "weight": 0.1585
     },
     {
       "pollster": "YouGov",
       "endDate": "2026-09-08",
-      "fieldDates": "September 3 – 8, 2026",
+      "fieldDates": "2026-09-03 to 2026-09-08",
       "sampleSize": 2041,
       "population": "LV",
       "partisan": null,
+      "sponsors": null,
       "results": [
         {
           "candidate": "Josh Turek (D)",
@@ -1129,41 +1144,10 @@
       ],
       "sourceUrl": "https://d3nkl3psvxxpe9.cloudfront.net/documents/iowa_election_20260903.pdf",
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.1591
-    },
-    {
-      "pollster": "YouGov",
-      "endDate": "2026-09-08",
-      "fieldDates": "2026-09-03 to 2026-09-08",
-      "sampleSize": 2127,
-      "population": "LV",
-      "partisan": null,
-      "sponsors": null,
-      "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 45,
-          "percentage": 45
-        },
-        {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 43,
-          "percentage": 43
-        }
-      ],
-      "sourceUrl": "https://d3nkl3psvxxpe9.cloudfront.net/documents/iowa_election_20260903.pdf",
-      "foundOn": [
-        "https://www.nytimes.com/interactive/polls/latest-polls.html"
-      ],
-      "reviewStatus": "auto",
-      "weight": 0.1591
+      "weight": 0.1585
     },
     {
       "pollster": "Emerson College",
@@ -1174,30 +1158,35 @@
       "partisan": null,
       "results": [
         {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 45,
-          "percentage": 45
-        },
-        {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 50,
-          "percentage": 50
+          "pct": 49.47,
+          "percentage": 49.47
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 45.05,
+          "percentage": 45.05
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 0.76,
+          "percentage": 0.76
         }
       ],
       "sourceUrl": "https://emersoncollegepolling.com/iowa-2026-poll-hinson-leads-turek/",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
       "sponsors": "Nexstar",
-      "weight": 0.0829
+      "weight": 0.0826
     },
     {
-      "pollster": "Global Strategy Group D-sponsored",
+      "pollster": "Global Strategy Group",
       "endDate": "2026-08-31",
       "fieldDates": "August 27–31, 2026",
       "sampleSize": 800,
@@ -1215,75 +1204,77 @@
           "party": "R",
           "pct": 42,
           "percentage": 42
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 6,
+          "percentage": 6
         }
       ],
       "sourceUrl": "https://www.semafor.com/article/09/09/2026/democratic-turek-holds-narrow-lead-in-iowa-senate-race-internal-polling-shows",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0418
-    },
-    {
-      "pollster": "Abacus Data",
-      "endDate": "2026-08-29",
-      "fieldDates": "2026-08-29",
-      "sampleSize": 2500,
-      "population": "LV",
-      "partisan": "R",
-      "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 54,
-          "percentage": 54
-        },
-        {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 45,
-          "percentage": 45
-        }
-      ],
-      "sourceUrl": "https://abacusdata.ca/the-trade-war-next-door-what-american-voters-think-about-tariffs-canada-and-the-battle-for-the-u-s-senate/",
-      "foundOn": [
-        "https://pollingsource.com/senate/IA",
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://www.nytimes.com/interactive/polls/latest-polls.html"
-      ],
-      "reviewStatus": "auto",
-      "weight": 0.0631
+      "weight": 0.0417
     },
     {
       "pollster": "Wedgewood Polls",
       "endDate": "2026-08-29",
       "fieldDates": "August 27–29, 2026",
       "sampleSize": 600,
-      "population": "LV",
+      "population": null,
       "partisan": null,
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 48,
-          "percentage": 48
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 50,
           "percentage": 50
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 48,
+          "percentage": 48
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0692
+      "weight": 0.0586
+    },
+    {
+      "pollster": "Abacus Data",
+      "endDate": "2026-08-29",
+      "fieldDates": "August 29, 2026",
+      "sampleSize": 2500,
+      "population": null,
+      "partisan": "R",
+      "results": [
+        {
+          "candidate": "Ashley Hinson (R)",
+          "party": "R",
+          "pct": 45,
+          "percentage": 45
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 54,
+          "percentage": 54
+        }
+      ],
+      "sourceUrl": null,
+      "foundOn": [
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
+      ],
+      "reviewStatus": "auto",
+      "weight": 0.0535
     },
     {
       "pollster": "Abacus Data",
@@ -1312,7 +1303,7 @@
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0496
+      "weight": 0.0494
     },
     {
       "pollster": "Suffolk University",
@@ -1323,88 +1314,37 @@
       "partisan": null,
       "results": [
         {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 41,
-          "percentage": 41
-        },
-        {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
-          "pct": 45,
-          "percentage": 45
+          "pct": 45.4,
+          "percentage": 45.4
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 40.8,
+          "percentage": 40.8
+        },
+        {
+          "candidate": "Thomas Laehn (LIB)",
+          "party": "O",
+          "pct": 4,
+          "percentage": 4
         }
       ],
       "sourceUrl": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/other-states#collapse-August-26-2026-Iowa-Governor-and-US-Senate-General-Election",
       "foundOn": [
         "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA",
         "https://www.nytimes.com/interactive/polls/latest-polls.html"
       ],
       "reviewStatus": "auto",
-      "weight": 0.055
-    },
-    {
-      "pollster": "Abacus data",
-      "endDate": "2026-08-22",
-      "fieldDates": "2026-08-22",
-      "sampleSize": null,
-      "population": "LV",
-      "partisan": null,
-      "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 54,
-          "percentage": 54
-        },
-        {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 45,
-          "percentage": 45
-        }
-      ],
-      "sourceUrl": null,
-      "foundOn": [
-        "https://pollingsource.com/senate/IA"
-      ],
-      "reviewStatus": "auto",
-      "weight": 0.0537
-    },
-    {
-      "pollster": "Iowa State Fair Straw",
-      "endDate": "2026-08-15",
-      "fieldDates": "2026-08-15",
-      "sampleSize": null,
-      "population": null,
-      "partisan": null,
-      "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 35.1,
-          "percentage": 35.1
-        },
-        {
-          "candidate": "Ashley Hinson (R)",
-          "party": "R",
-          "pct": 61.1,
-          "percentage": 61.1
-        }
-      ],
-      "sourceUrl": null,
-      "foundOn": [
-        "https://pollingsource.com/senate/IA"
-      ],
-      "reviewStatus": "auto",
-      "weight": 0.0388
+      "weight": 0.0548
     },
     {
       "pollster": "Emerson College",
       "endDate": "2026-08-04",
       "endDateUS": "8/4/2026",
-      "weight": 0.0423,
+      "weight": 0.0421,
       "sampleSize": 712,
       "population": "LV",
       "results": [
@@ -1499,29 +1439,28 @@
       "endDate": "2026-06-27",
       "fieldDates": "June 15–27, 2026",
       "sampleSize": 600,
-      "population": "LV",
+      "population": null,
       "partisan": null,
       "results": [
-        {
-          "candidate": "Josh Turek (D)",
-          "party": "D",
-          "pct": 46,
-          "percentage": 46
-        },
         {
           "candidate": "Ashley Hinson (R)",
           "party": "R",
           "pct": 48,
           "percentage": 48
+        },
+        {
+          "candidate": "Josh Turek (D)",
+          "party": "D",
+          "pct": 46,
+          "percentage": 46
         }
       ],
       "sourceUrl": null,
       "foundOn": [
-        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-        "https://pollingsource.com/senate/IA"
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
       ],
       "reviewStatus": "auto",
-      "weight": 0.0161
+      "weight": 0.0137
     },
     {
       "pollster": "Cygnal (R)",
