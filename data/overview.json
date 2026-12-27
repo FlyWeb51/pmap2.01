@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:50:19.105Z",
+  "generatedAt": "2026-12-27T21:04:31.457Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -668,11 +668,11 @@
         },
         {
           "atLeast": 12,
-          "pct": 99
+          "pct": 98.5
         },
         {
           "atLeast": 13,
-          "pct": 99.5
+          "pct": 98
         },
         {
           "atLeast": 13.5,
@@ -684,7 +684,7 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 94
+          "pct": 93.5
         },
         {
           "atLeast": 14.3,
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-27T16:40:31.205Z"
+    "fetchedAt": "2026-12-27T21:04:31.336Z"
   },
   "markets": {
     "blueWave": null,
@@ -722,43 +722,22 @@
   },
   "governors": [
     {
-      "state": "CO",
-      "name": "Colorado",
-      "kalshiD": 0.987,
-      "holder": "D",
-      "incumbent": "Jared Polis",
+      "state": "ID",
+      "name": "Idaho",
+      "kalshiD": 0.008,
+      "holder": "R",
+      "incumbent": "Brad Little",
       "flip": false,
-      "dem": "Phil Weiser",
-      "rep": "Victor Marx",
+      "dem": "Terri Pickens",
+      "rep": "Brad Little",
       "poll": {
-        "averageMargin": 15,
+        "averageMargin": -19,
         "averagePolls": 1,
         "latest": {
-          "pollster": "Research Co.",
-          "endDate": "2026-11-02",
-          "margin": 15
+          "pollster": "VoteNexus",
+          "endDate": "2026-10-22"
         },
-        "source": "NYT"
-      }
-    },
-    {
-      "state": "CA",
-      "name": "California",
-      "kalshiD": 0.992,
-      "holder": "D",
-      "incumbent": "Gavin Newsom",
-      "flip": false,
-      "dem": "Xavier Becerra",
-      "rep": "Steve Hilton",
-      "poll": {
-        "averageMargin": 26.4,
-        "averagePolls": 1,
-        "latest": {
-          "pollster": "ActiVote",
-          "endDate": "2026-10-31",
-          "margin": 26.400000000000006
-        },
-        "source": "NYT"
+        "source": "site"
       }
     },
     {
@@ -777,6 +756,26 @@
           "pollster": "AtlasIntel",
           "endDate": "2026-11-01",
           "margin": 17.5
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "GA",
+      "name": "Georgia",
+      "kalshiD": 0.998,
+      "holder": "R",
+      "incumbent": "Brian Kemp",
+      "flip": true,
+      "dem": "Keisha Lance Bottoms",
+      "rep": "Rick Jackson",
+      "poll": {
+        "averageMargin": 0.5,
+        "averagePolls": 2,
+        "latest": {
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": 1
         },
         "source": "NYT"
       }
@@ -1076,7 +1075,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-27T16:40:31.213Z",
+    "updated": "2026-12-27T21:04:31.349Z",
     "day": [],
     "week": []
   },
@@ -1111,7 +1110,7 @@
     "houseRtoD": 0,
     "senateDtoR": 0,
     "senateRtoD": 2,
-    "govRtoD": 1,
+    "govRtoD": 2,
     "govDtoR": 0
   },
   "tossups": [
@@ -1135,7 +1134,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-27T16:40:31.222Z",
+    "kalshiUpdated": "2026-12-27T21:04:31.355Z",
     "nytUpdated": "2026-12-27T13:39:59.646Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
