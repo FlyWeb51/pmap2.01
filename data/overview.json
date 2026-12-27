@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:40:00.131Z",
+  "generatedAt": "2026-12-27T16:40:31.334Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -24,10 +24,10 @@
       "tiltR": 7,
       "R": 213
     },
-    "expectedD": 219,
-    "expectedR": 216,
-    "kalshiMarkets": 13,
-    "netD": 6
+    "expectedD": 216,
+    "expectedR": 219,
+    "kalshiMarkets": 3,
+    "netD": 3
   },
   "senate": {
     "current": {
@@ -652,7 +652,7 @@
         },
         {
           "atLeast": 8,
-          "pct": 98.5
+          "pct": 99.5
         },
         {
           "atLeast": 9,
@@ -668,7 +668,7 @@
         },
         {
           "atLeast": 12,
-          "pct": 98.5
+          "pct": 99
         },
         {
           "atLeast": 13,
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-27T09:29:30.866Z"
+    "fetchedAt": "2026-12-27T16:40:31.205Z"
   },
   "markets": {
     "blueWave": null,
@@ -721,6 +721,46 @@
     "senateSeatsWonD": null
   },
   "governors": [
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "kalshiD": 0.987,
+      "holder": "D",
+      "incumbent": "Jared Polis",
+      "flip": false,
+      "dem": "Phil Weiser",
+      "rep": "Victor Marx",
+      "poll": {
+        "averageMargin": 15,
+        "averagePolls": 1,
+        "latest": {
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": 15
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "kalshiD": 0.992,
+      "holder": "D",
+      "incumbent": "Gavin Newsom",
+      "flip": false,
+      "dem": "Xavier Becerra",
+      "rep": "Steve Hilton",
+      "poll": {
+        "averageMargin": 26.4,
+        "averagePolls": 1,
+        "latest": {
+          "pollster": "ActiVote",
+          "endDate": "2026-10-31",
+          "margin": 26.400000000000006
+        },
+        "source": "NYT"
+      }
+    },
     {
       "state": "AK",
       "name": "Alaska",
@@ -737,26 +777,6 @@
           "pollster": "AtlasIntel",
           "endDate": "2026-11-01",
           "margin": 17.5
-        },
-        "source": "NYT"
-      }
-    },
-    {
-      "state": "KS",
-      "name": "Kansas",
-      "kalshiD": 0.9990000000000001,
-      "holder": "D",
-      "incumbent": "Laura Kelly",
-      "flip": false,
-      "dem": "Cindy Holscher",
-      "rep": "Ty Masterson",
-      "poll": {
-        "averageMargin": 1.5,
-        "averagePolls": 5,
-        "latest": {
-          "pollster": "AtlasIntel",
-          "endDate": "2026-11-01",
-          "margin": 4.299999999999997
         },
         "source": "NYT"
       }
@@ -1056,41 +1076,17 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-27T09:29:30.875Z",
+    "updated": "2026-12-27T16:40:31.213Z",
     "day": [],
     "week": []
   },
   "flips": [
     {
       "chamber": "House",
-      "id": "AZ-01",
-      "holder": "R",
-      "incumbent": "David Schweikert",
-      "favored": "D",
-      "prob": 100
-    },
-    {
-      "chamber": "House",
       "id": "ME-02",
       "holder": "D",
       "incumbent": "Jared F. Golden",
       "favored": "R",
-      "prob": 100
-    },
-    {
-      "chamber": "House",
-      "id": "MT-01",
-      "holder": "R",
-      "incumbent": "Ryan K. Zinke",
-      "favored": "D",
-      "prob": 100
-    },
-    {
-      "chamber": "House",
-      "id": "NY-17",
-      "holder": "R",
-      "incumbent": "Michael Lawler",
-      "favored": "D",
       "prob": 100
     },
     {
@@ -1108,27 +1104,11 @@
       "incumbent": "Cindy Hyde-Smith",
       "favored": "D",
       "prob": 100
-    },
-    {
-      "chamber": "House",
-      "id": "AZ-06",
-      "holder": "R",
-      "incumbent": "Juan Ciscomani",
-      "favored": "D",
-      "prob": 99
-    },
-    {
-      "chamber": "House",
-      "id": "VA-01",
-      "holder": "R",
-      "incumbent": "Robert J. Wittman",
-      "favored": "D",
-      "prob": 99
     }
   ],
   "flipCounts": {
     "houseDtoR": 1,
-    "houseRtoD": 5,
+    "houseRtoD": 0,
     "senateDtoR": 0,
     "senateRtoD": 2,
     "govRtoD": 1,
@@ -1136,52 +1116,10 @@
   },
   "tossups": [
     {
-      "id": "UT-02",
-      "holder": "R",
-      "incumbent": "Celeste Maloy",
-      "dPct": 2
-    },
-    {
-      "id": "AZ-06",
-      "holder": "R",
-      "incumbent": "Juan Ciscomani",
-      "dPct": 99
-    },
-    {
-      "id": "VA-01",
-      "holder": "R",
-      "incumbent": "Robert J. Wittman",
-      "dPct": 99
-    },
-    {
       "id": "AZ-02",
       "holder": "R",
       "incumbent": "Elijah Crane",
       "dPct": 1
-    },
-    {
-      "id": "FL-13",
-      "holder": "R",
-      "incumbent": "Anna Paulina Luna",
-      "dPct": 1
-    },
-    {
-      "id": "MT-01",
-      "holder": "R",
-      "incumbent": "Ryan K. Zinke",
-      "dPct": 100
-    },
-    {
-      "id": "NY-17",
-      "holder": "R",
-      "incumbent": "Michael Lawler",
-      "dPct": 100
-    },
-    {
-      "id": "NC-01",
-      "holder": "D",
-      "incumbent": "Donald G. Davis",
-      "dPct": 100
     },
     {
       "id": "AK-AL",
@@ -1190,32 +1128,14 @@
       "dPct": 0
     },
     {
-      "id": "CO-03",
-      "holder": "R",
-      "incumbent": "Jeff Hurd",
-      "dPct": 0
-    },
-    {
       "id": "ME-02",
       "holder": "D",
       "incumbent": "Jared F. Golden",
       "dPct": 0
-    },
-    {
-      "id": "AZ-01",
-      "holder": "R",
-      "incumbent": "David Schweikert",
-      "dPct": 100
-    },
-    {
-      "id": "CA-47",
-      "holder": "D",
-      "incumbent": "Dave Min",
-      "dPct": 100
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-27T09:29:30.879Z",
+    "kalshiUpdated": "2026-12-27T16:40:31.222Z",
     "nytUpdated": "2026-12-27T13:39:59.646Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
