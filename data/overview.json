@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:08:07.694Z",
+  "generatedAt": "2026-12-28T19:02:02.578Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -26,7 +26,7 @@
     },
     "expectedD": 216,
     "expectedR": 219,
-    "kalshiMarkets": 3,
+    "kalshiMarkets": 2,
     "netD": 3
   },
   "senate": {
@@ -680,15 +680,15 @@
         },
         {
           "atLeast": 14,
-          "pct": 96.5
+          "pct": 96
         },
         {
           "atLeast": 14.2,
-          "pct": 93.5
+          "pct": 94
         },
         {
           "atLeast": 14.3,
-          "pct": 18.5
+          "pct": 11
         },
         {
           "atLeast": 14.4,
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-28T08:08:07.553Z"
+    "fetchedAt": "2026-12-28T19:02:02.471Z"
   },
   "markets": {
     "blueWave": null,
@@ -721,6 +721,26 @@
     "senateSeatsWonD": null
   },
   "governors": [
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "kalshiD": 0.987,
+      "holder": "D",
+      "incumbent": "Jared Polis",
+      "flip": false,
+      "dem": "Phil Weiser",
+      "rep": "Victor Marx",
+      "poll": {
+        "averageMargin": 15,
+        "averagePolls": 1,
+        "latest": {
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": 15
+        },
+        "source": "NYT"
+      }
+    },
     {
       "state": "AK",
       "name": "Alaska",
@@ -742,21 +762,21 @@
       }
     },
     {
-      "state": "FL",
-      "name": "Florida",
-      "kalshiD": 0.002,
-      "holder": "R",
-      "incumbent": "Ron DeSantis",
+      "state": "CT",
+      "name": "Connecticut",
+      "kalshiD": 0.998,
+      "holder": "D",
+      "incumbent": "Ned Lamont",
       "flip": false,
-      "dem": "David Jolly",
-      "rep": "Byron Donalds",
+      "dem": "Ned Lamont",
+      "rep": "Ryan Fazio",
       "poll": {
-        "averageMargin": -4.1,
-        "averagePolls": 5,
+        "averageMargin": 13,
+        "averagePolls": 1,
         "latest": {
-          "pollster": "Research Co.",
-          "endDate": "2026-11-02",
-          "margin": -4
+          "pollster": "University of New Hampshire",
+          "endDate": "2026-10-31",
+          "margin": 13
         },
         "source": "NYT"
       }
@@ -1056,7 +1076,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-28T08:08:07.564Z",
+    "updated": "2026-12-28T19:02:02.481Z",
     "day": [],
     "week": []
   },
@@ -1096,12 +1116,6 @@
   },
   "tossups": [
     {
-      "id": "AZ-02",
-      "holder": "R",
-      "incumbent": "Elijah Crane",
-      "dPct": 1
-    },
-    {
       "id": "AK-AL",
       "holder": "R",
       "incumbent": "Nicholas J. Begich III",
@@ -1115,7 +1129,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-28T08:08:07.571Z",
+    "kalshiUpdated": "2026-12-28T19:02:02.486Z",
     "nytUpdated": "2026-12-28T06:58:52.398Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
