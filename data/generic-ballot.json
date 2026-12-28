@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "U.S. House generic ballot, 2026",
-    "generated": "2026-12-27T22:28:45.449Z",
+    "generated": "2026-12-28T06:58:52.933Z",
     "asOf": "2026-11-01",
     "source": "Site poll set (NYT polling data, Wikipedia, PollingSource); average matches data/poll-average/generic-ballot.json",
     "weighting": "recency (30-day half-life) x sqrt(sample size, capped 2x) x population (LV 1.0 / RV 0.9 / A 0.7) x independence (partisan 0.5), last 90 days",
     "pollCount": 56,
     "dateRange": [
-      "2026-09-28",
+      "2026-10-01",
       "2026-11-01"
     ]
   },
@@ -169,6 +169,12 @@
     },
     {
       "date": "2026-12-27",
+      "dem": 50.91,
+      "rep": 42.49,
+      "margin": 8.41
+    },
+    {
+      "date": "2026-12-28",
       "dem": 50.8,
       "rep": 42.6,
       "margin": 8.3
