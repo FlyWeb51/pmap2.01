@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:11:03.451Z",
+  "generatedAt": "2026-12-29T23:39:52.574Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -672,7 +672,7 @@
         },
         {
           "atLeast": 13,
-          "pct": 98
+          "pct": 98.5
         },
         {
           "atLeast": 13.5,
@@ -688,7 +688,7 @@
         },
         {
           "atLeast": 14.3,
-          "pct": 12.5
+          "pct": 12
         },
         {
           "atLeast": 14.4,
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-29T18:01:54.808Z"
+    "fetchedAt": "2026-12-29T23:39:52.452Z"
   },
   "markets": {
     "blueWave": null,
@@ -721,6 +721,26 @@
     "senateSeatsWonD": null
   },
   "governors": [
+    {
+      "state": "IA",
+      "name": "Iowa",
+      "kalshiD": 0.996,
+      "holder": "R",
+      "incumbent": "Kim Reynolds",
+      "flip": true,
+      "dem": "Rob Sand",
+      "rep": "Zach Lahn",
+      "poll": {
+        "averageMargin": 9.3,
+        "averagePolls": 2,
+        "latest": {
+          "pollster": "AtlasIntel",
+          "endDate": "2026-11-01",
+          "margin": 10.100000000000001
+        },
+        "source": "NYT"
+      }
+    },
     {
       "state": "AK",
       "name": "Alaska",
@@ -742,41 +762,21 @@
       }
     },
     {
-      "state": "CT",
-      "name": "Connecticut",
-      "kalshiD": 0.998,
+      "state": "KS",
+      "name": "Kansas",
+      "kalshiD": 0.9990000000000001,
       "holder": "D",
-      "incumbent": "Ned Lamont",
+      "incumbent": "Laura Kelly",
       "flip": false,
-      "dem": "Ned Lamont",
-      "rep": "Ryan Fazio",
+      "dem": "Cindy Holscher",
+      "rep": "Ty Masterson",
       "poll": {
-        "averageMargin": 13,
-        "averagePolls": 1,
+        "averageMargin": 2.2,
+        "averagePolls": 4,
         "latest": {
-          "pollster": "University of New Hampshire",
-          "endDate": "2026-10-31",
-          "margin": 13
-        },
-        "source": "NYT"
-      }
-    },
-    {
-      "state": "FL",
-      "name": "Florida",
-      "kalshiD": 0.002,
-      "holder": "R",
-      "incumbent": "Ron DeSantis",
-      "flip": false,
-      "dem": "David Jolly",
-      "rep": "Byron Donalds",
-      "poll": {
-        "averageMargin": -4.3,
-        "averagePolls": 2,
-        "latest": {
-          "pollster": "Research Co.",
-          "endDate": "2026-11-02",
-          "margin": -4
+          "pollster": "AtlasIntel",
+          "endDate": "2026-11-01",
+          "margin": 4.299999999999997
         },
         "source": "NYT"
       }
@@ -1063,7 +1063,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-29T18:01:54.815Z",
+    "updated": "2026-12-29T23:39:52.464Z",
     "day": [],
     "week": []
   },
@@ -1082,7 +1082,7 @@
     "houseRtoD": 0,
     "senateDtoR": 0,
     "senateRtoD": 1,
-    "govRtoD": 1,
+    "govRtoD": 2,
     "govDtoR": 0
   },
   "tossups": [
@@ -1094,7 +1094,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-29T18:01:54.819Z",
+    "kalshiUpdated": "2026-12-29T23:39:52.470Z",
     "nytUpdated": "2026-12-29T20:11:03.031Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
