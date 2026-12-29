@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:03:37.075Z",
+  "generatedAt": "2026-12-29T18:01:54.914Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -26,7 +26,7 @@
     },
     "expectedD": 216,
     "expectedR": 219,
-    "kalshiMarkets": 2,
+    "kalshiMarkets": 1,
     "netD": 3
   },
   "senate": {
@@ -39,8 +39,8 @@
       "D": 34,
       "R": 31
     },
-    "expectedD": 50,
-    "expectedR": 50,
+    "expectedD": 49,
+    "expectedR": 51,
     "dNetNeeded": 4,
     "races": [
       {
@@ -59,23 +59,6 @@
             "margin": 5.5
           },
           "source": "NYT"
-        }
-      },
-      {
-        "state": "MS",
-        "name": "Mississippi",
-        "incumbent": "Cindy Hyde-Smith",
-        "holder": "R",
-        "special": false,
-        "kalshiD": 0.9990000000000001,
-        "nyt": {
-          "averageMargin": -3.6,
-          "averagePolls": 2,
-          "latest": {
-            "pollster": "Change Research D-sponsored Not in average",
-            "endDate": "2026-10-22"
-          },
-          "source": "site"
         }
       },
       {
@@ -426,6 +409,23 @@
         }
       },
       {
+        "state": "MS",
+        "name": "Mississippi",
+        "incumbent": "Cindy Hyde-Smith",
+        "holder": "R",
+        "special": false,
+        "kalshiD": null,
+        "nyt": {
+          "averageMargin": -3.6,
+          "averagePolls": 2,
+          "latest": {
+            "pollster": "Change Research D-sponsored Not in average",
+            "endDate": "2026-10-22"
+          },
+          "source": "site"
+        }
+      },
+      {
         "state": "WY",
         "name": "Wyoming",
         "incumbent": "Cynthia M. Lummis",
@@ -680,15 +680,15 @@
         },
         {
           "atLeast": 14,
-          "pct": 96
+          "pct": 96.5
         },
         {
           "atLeast": 14.2,
-          "pct": 94
+          "pct": 94.5
         },
         {
           "atLeast": 14.3,
-          "pct": 11.5
+          "pct": 12.5
         },
         {
           "atLeast": 14.4,
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-29T10:03:36.965Z"
+    "fetchedAt": "2026-12-29T18:01:54.808Z"
   },
   "markets": {
     "blueWave": null,
@@ -721,17 +721,6 @@
     "senateSeatsWonD": null
   },
   "governors": [
-    {
-      "state": "MD",
-      "name": "Maryland",
-      "kalshiD": 0.993,
-      "holder": "D",
-      "incumbent": "Wes Moore",
-      "flip": false,
-      "dem": "Wes Moore",
-      "rep": "Dan Cox",
-      "poll": null
-    },
     {
       "state": "AK",
       "name": "Alaska",
@@ -748,6 +737,46 @@
           "pollster": "AtlasIntel",
           "endDate": "2026-11-01",
           "margin": 17.5
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "kalshiD": 0.998,
+      "holder": "D",
+      "incumbent": "Ned Lamont",
+      "flip": false,
+      "dem": "Ned Lamont",
+      "rep": "Ryan Fazio",
+      "poll": {
+        "averageMargin": 13,
+        "averagePolls": 1,
+        "latest": {
+          "pollster": "University of New Hampshire",
+          "endDate": "2026-10-31",
+          "margin": 13
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "kalshiD": 0.002,
+      "holder": "R",
+      "incumbent": "Ron DeSantis",
+      "flip": false,
+      "dem": "David Jolly",
+      "rep": "Byron Donalds",
+      "poll": {
+        "averageMargin": -4.3,
+        "averagePolls": 2,
+        "latest": {
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": -4
         },
         "source": "NYT"
       }
@@ -1034,19 +1063,11 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-29T10:03:36.973Z",
+    "updated": "2026-12-29T18:01:54.815Z",
     "day": [],
     "week": []
   },
   "flips": [
-    {
-      "chamber": "House",
-      "id": "ME-02",
-      "holder": "D",
-      "incumbent": "Jared F. Golden",
-      "favored": "R",
-      "prob": 100
-    },
     {
       "chamber": "Senate",
       "id": "AK",
@@ -1054,21 +1075,13 @@
       "incumbent": "Dan Sullivan",
       "favored": "D",
       "prob": 100
-    },
-    {
-      "chamber": "Senate",
-      "id": "MS",
-      "holder": "R",
-      "incumbent": "Cindy Hyde-Smith",
-      "favored": "D",
-      "prob": 100
     }
   ],
   "flipCounts": {
-    "houseDtoR": 1,
+    "houseDtoR": 0,
     "houseRtoD": 0,
     "senateDtoR": 0,
-    "senateRtoD": 2,
+    "senateRtoD": 1,
     "govRtoD": 1,
     "govDtoR": 0
   },
@@ -1078,16 +1091,10 @@
       "holder": "R",
       "incumbent": "Nicholas J. Begich III",
       "dPct": 0
-    },
-    {
-      "id": "ME-02",
-      "holder": "D",
-      "incumbent": "Jared F. Golden",
-      "dPct": 0
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-29T10:03:36.978Z",
+    "kalshiUpdated": "2026-12-29T18:01:54.819Z",
     "nytUpdated": "2026-12-29T07:25:40.221Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
