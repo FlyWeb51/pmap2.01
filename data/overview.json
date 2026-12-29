@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:25:40.625Z",
+  "generatedAt": "2026-12-29T10:03:37.075Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -684,7 +684,7 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 94.5
+          "pct": 94
         },
         {
           "atLeast": 14.3,
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-29T02:25:47.416Z"
+    "fetchedAt": "2026-12-29T10:03:36.965Z"
   },
   "markets": {
     "blueWave": null,
@@ -722,23 +722,15 @@
   },
   "governors": [
     {
-      "state": "AR",
-      "name": "Arkansas",
-      "kalshiD": 0.02,
-      "holder": "R",
-      "incumbent": "Sarah Huckabee Sanders",
+      "state": "MD",
+      "name": "Maryland",
+      "kalshiD": 0.993,
+      "holder": "D",
+      "incumbent": "Wes Moore",
       "flip": false,
-      "dem": "Fred Love",
-      "rep": "Sarah Huckabee Sanders",
-      "poll": {
-        "averageMargin": -19,
-        "averagePolls": 1,
-        "latest": {
-          "pollster": "Hendrix College",
-          "endDate": "2026-10-13"
-        },
-        "source": "site"
-      }
+      "dem": "Wes Moore",
+      "rep": "Dan Cox",
+      "poll": null
     },
     {
       "state": "AK",
@@ -756,46 +748,6 @@
           "pollster": "AtlasIntel",
           "endDate": "2026-11-01",
           "margin": 17.5
-        },
-        "source": "NYT"
-      }
-    },
-    {
-      "state": "CT",
-      "name": "Connecticut",
-      "kalshiD": 0.998,
-      "holder": "D",
-      "incumbent": "Ned Lamont",
-      "flip": false,
-      "dem": "Ned Lamont",
-      "rep": "Ryan Fazio",
-      "poll": {
-        "averageMargin": 13,
-        "averagePolls": 1,
-        "latest": {
-          "pollster": "University of New Hampshire",
-          "endDate": "2026-10-31",
-          "margin": 13
-        },
-        "source": "NYT"
-      }
-    },
-    {
-      "state": "FL",
-      "name": "Florida",
-      "kalshiD": 0.002,
-      "holder": "R",
-      "incumbent": "Ron DeSantis",
-      "flip": false,
-      "dem": "David Jolly",
-      "rep": "Byron Donalds",
-      "poll": {
-        "averageMargin": -4.3,
-        "averagePolls": 2,
-        "latest": {
-          "pollster": "Research Co.",
-          "endDate": "2026-11-02",
-          "margin": -4
         },
         "source": "NYT"
       }
@@ -1082,7 +1034,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-29T02:25:47.424Z",
+    "updated": "2026-12-29T10:03:36.973Z",
     "day": [],
     "week": []
   },
@@ -1135,7 +1087,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-29T02:25:47.429Z",
+    "kalshiUpdated": "2026-12-29T10:03:36.978Z",
     "nytUpdated": "2026-12-29T07:25:40.221Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
