@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:44:32.133Z",
+  "generatedAt": "2026-12-29T02:25:47.524Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -684,11 +684,11 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 94
+          "pct": 94.5
         },
         {
           "atLeast": 14.3,
-          "pct": 11
+          "pct": 11.5
         },
         {
           "atLeast": 14.4,
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-28T19:02:02.471Z"
+    "fetchedAt": "2026-12-29T02:25:47.416Z"
   },
   "markets": {
     "blueWave": null,
@@ -722,23 +722,22 @@
   },
   "governors": [
     {
-      "state": "CO",
-      "name": "Colorado",
-      "kalshiD": 0.987,
-      "holder": "D",
-      "incumbent": "Jared Polis",
+      "state": "AR",
+      "name": "Arkansas",
+      "kalshiD": 0.02,
+      "holder": "R",
+      "incumbent": "Sarah Huckabee Sanders",
       "flip": false,
-      "dem": "Phil Weiser",
-      "rep": "Victor Marx",
+      "dem": "Fred Love",
+      "rep": "Sarah Huckabee Sanders",
       "poll": {
-        "averageMargin": 15,
+        "averageMargin": -19,
         "averagePolls": 1,
         "latest": {
-          "pollster": "Research Co.",
-          "endDate": "2026-11-02",
-          "margin": 15
+          "pollster": "Hendrix College",
+          "endDate": "2026-10-13"
         },
-        "source": "NYT"
+        "source": "site"
       }
     },
     {
@@ -777,6 +776,26 @@
           "pollster": "University of New Hampshire",
           "endDate": "2026-10-31",
           "margin": 13
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "kalshiD": 0.002,
+      "holder": "R",
+      "incumbent": "Ron DeSantis",
+      "flip": false,
+      "dem": "David Jolly",
+      "rep": "Byron Donalds",
+      "poll": {
+        "averageMargin": -4.1,
+        "averagePolls": 5,
+        "latest": {
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": -4
         },
         "source": "NYT"
       }
@@ -1076,7 +1095,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-28T19:02:02.481Z",
+    "updated": "2026-12-29T02:25:47.424Z",
     "day": [],
     "week": []
   },
@@ -1129,7 +1148,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-28T19:02:02.486Z",
+    "kalshiUpdated": "2026-12-29T02:25:47.429Z",
     "nytUpdated": "2026-12-28T22:44:31.778Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
