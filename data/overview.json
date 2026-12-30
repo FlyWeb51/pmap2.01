@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:05:01.904Z",
+  "generatedAt": "2026-12-30T19:33:08.861Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -634,11 +634,11 @@
         },
         {
           "atLeast": 4,
-          "pct": 99
+          "pct": 99.5
         },
         {
           "atLeast": 5,
-          "pct": 99
+          "pct": 99.5
         },
         {
           "atLeast": 6,
@@ -710,7 +710,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-30T11:54:44.677Z"
+    "fetchedAt": "2026-12-30T19:33:08.733Z"
   },
   "markets": {
     "blueWave": null,
@@ -720,23 +720,42 @@
   },
   "governors": [
     {
-      "state": "AK",
-      "name": "Alaska",
-      "kalshiD": 0.998,
-      "holder": "R",
-      "incumbent": "Mike Dunleavy",
-      "flip": true,
-      "dem": "Democratic party",
-      "rep": "Republican party",
+      "state": "CO",
+      "name": "Colorado",
+      "kalshiD": 0.987,
+      "holder": "D",
+      "incumbent": "Jared Polis",
+      "flip": false,
+      "dem": "Phil Weiser",
+      "rep": "Victor Marx",
       "poll": {
-        "averageMargin": 17.5,
+        "averageMargin": 15,
         "averagePolls": 1,
         "latest": {
-          "pollster": "AtlasIntel",
-          "endDate": "2026-11-01",
-          "margin": 17.5
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": 15
         },
         "source": "NYT"
+      }
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "kalshiD": 0.992,
+      "holder": "D",
+      "incumbent": "Gavin Newsom",
+      "flip": false,
+      "dem": "Xavier Becerra",
+      "rep": "Steve Hilton",
+      "poll": {
+        "averageMargin": 23.7,
+        "averagePolls": 8,
+        "latest": {
+          "pollster": "ActiVote",
+          "endDate": "2026-10-31"
+        },
+        "source": "site"
       }
     }
   ],
@@ -1021,7 +1040,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-30T11:54:44.689Z",
+    "updated": "2026-12-30T19:33:08.744Z",
     "day": [],
     "week": []
   },
@@ -1040,7 +1059,7 @@
     "houseRtoD": 0,
     "senateDtoR": 0,
     "senateRtoD": 1,
-    "govRtoD": 1,
+    "govRtoD": 0,
     "govDtoR": 0
   },
   "tossups": [
@@ -1052,7 +1071,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-30T11:54:44.696Z",
+    "kalshiUpdated": "2026-12-30T19:33:08.751Z",
     "nytUpdated": "2026-12-30T06:51:51.071Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
