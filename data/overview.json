@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:39:52.574Z",
+  "generatedAt": "2026-12-30T03:46:15.588Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -712,7 +712,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-29T23:39:52.452Z"
+    "fetchedAt": "2026-12-30T03:46:15.470Z"
   },
   "markets": {
     "blueWave": null,
@@ -721,26 +721,6 @@
     "senateSeatsWonD": null
   },
   "governors": [
-    {
-      "state": "IA",
-      "name": "Iowa",
-      "kalshiD": 0.996,
-      "holder": "R",
-      "incumbent": "Kim Reynolds",
-      "flip": true,
-      "dem": "Rob Sand",
-      "rep": "Zach Lahn",
-      "poll": {
-        "averageMargin": 9.3,
-        "averagePolls": 2,
-        "latest": {
-          "pollster": "AtlasIntel",
-          "endDate": "2026-11-01",
-          "margin": 10.100000000000001
-        },
-        "source": "NYT"
-      }
-    },
     {
       "state": "AK",
       "name": "Alaska",
@@ -757,6 +737,26 @@
           "pollster": "AtlasIntel",
           "endDate": "2026-11-01",
           "margin": 17.5
+        },
+        "source": "NYT"
+      }
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "kalshiD": 0.998,
+      "holder": "D",
+      "incumbent": "Ned Lamont",
+      "flip": false,
+      "dem": "Ned Lamont",
+      "rep": "Ryan Fazio",
+      "poll": {
+        "averageMargin": 13,
+        "averagePolls": 1,
+        "latest": {
+          "pollster": "University of New Hampshire",
+          "endDate": "2026-10-31",
+          "margin": 13
         },
         "source": "NYT"
       }
@@ -1063,7 +1063,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-29T23:39:52.464Z",
+    "updated": "2026-12-30T03:46:15.479Z",
     "day": [],
     "week": []
   },
@@ -1082,7 +1082,7 @@
     "houseRtoD": 0,
     "senateDtoR": 0,
     "senateRtoD": 1,
-    "govRtoD": 2,
+    "govRtoD": 1,
     "govDtoR": 0
   },
   "tossups": [
@@ -1094,7 +1094,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-29T23:39:52.470Z",
+    "kalshiUpdated": "2026-12-30T03:46:15.485Z",
     "nytUpdated": "2026-12-29T20:11:03.031Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
