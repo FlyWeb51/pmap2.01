@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:28:16.272Z",
+  "generatedAt": "2026-12-31T15:47:53.092Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -644,15 +644,15 @@
         },
         {
           "atLeast": 9,
-          "pct": 99.5
+          "pct": 98.5
         },
         {
           "atLeast": 10,
-          "pct": 99.5
+          "pct": 98.5
         },
         {
           "atLeast": 11,
-          "pct": 99
+          "pct": 98
         },
         {
           "atLeast": 12,
@@ -672,11 +672,11 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 94.5
+          "pct": 95
         },
         {
           "atLeast": 14.3,
-          "pct": 11.5
+          "pct": 11
         },
         {
           "atLeast": 14.4,
@@ -700,7 +700,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-31T07:28:16.133Z"
+    "fetchedAt": "2026-12-31T15:47:52.993Z"
   },
   "markets": {
     "blueWave": null,
@@ -710,35 +710,43 @@
   },
   "governors": [
     {
-      "state": "CO",
-      "name": "Colorado",
-      "kalshiD": 0.987,
+      "state": "CT",
+      "name": "Connecticut",
+      "kalshiD": 0.998,
       "holder": "D",
-      "incumbent": "Jared Polis",
+      "incumbent": "Ned Lamont",
       "flip": false,
-      "dem": "Phil Weiser",
-      "rep": "Victor Marx",
+      "dem": "Ned Lamont",
+      "rep": "Ryan Fazio",
       "poll": {
-        "averageMargin": 15,
+        "averageMargin": 19,
+        "averagePolls": 5,
+        "latest": {
+          "pollster": "University of New Hampshire",
+          "endDate": "2026-10-31"
+        },
+        "source": "site"
+      }
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "kalshiD": 0.002,
+      "holder": "R",
+      "incumbent": "Ron DeSantis",
+      "flip": false,
+      "dem": "David Jolly",
+      "rep": "Byron Donalds",
+      "poll": {
+        "averageMargin": -4,
         "averagePolls": 1,
         "latest": {
           "pollster": "Research Co.",
           "endDate": "2026-11-02",
-          "margin": 15
+          "margin": -4
         },
         "source": "NYT"
       }
-    },
-    {
-      "state": "MD",
-      "name": "Maryland",
-      "kalshiD": 0.993,
-      "holder": "D",
-      "incumbent": "Wes Moore",
-      "flip": false,
-      "dem": "Wes Moore",
-      "rep": "Dan Cox",
-      "poll": null
     }
   ],
   "candidatePerformance": {
@@ -1022,7 +1030,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-31T07:28:16.144Z",
+    "updated": "2026-12-31T15:47:53.000Z",
     "day": [],
     "week": []
   },
@@ -1053,7 +1061,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-31T07:28:16.151Z",
+    "kalshiUpdated": "2026-12-31T15:47:53.005Z",
     "nytUpdated": "2026-12-31T06:52:56.444Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
