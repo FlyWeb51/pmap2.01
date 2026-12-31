@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:44:18.421Z",
+  "generatedAt": "2026-12-31T00:42:08.736Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -650,7 +650,7 @@
         },
         {
           "atLeast": 8,
-          "pct": 99.5
+          "pct": 99
         },
         {
           "atLeast": 9,
@@ -686,7 +686,7 @@
         },
         {
           "atLeast": 14.3,
-          "pct": 11.5
+          "pct": 12
         },
         {
           "atLeast": 14.4,
@@ -710,7 +710,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-30T19:33:08.733Z"
+    "fetchedAt": "2026-12-31T00:42:08.638Z"
   },
   "markets": {
     "blueWave": null,
@@ -740,22 +740,23 @@
       }
     },
     {
-      "state": "CA",
-      "name": "California",
-      "kalshiD": 0.992,
-      "holder": "D",
-      "incumbent": "Gavin Newsom",
+      "state": "FL",
+      "name": "Florida",
+      "kalshiD": 0.002,
+      "holder": "R",
+      "incumbent": "Ron DeSantis",
       "flip": false,
-      "dem": "Xavier Becerra",
-      "rep": "Steve Hilton",
+      "dem": "David Jolly",
+      "rep": "Byron Donalds",
       "poll": {
-        "averageMargin": 23.7,
-        "averagePolls": 8,
+        "averageMargin": -4,
+        "averagePolls": 1,
         "latest": {
-          "pollster": "ActiVote",
-          "endDate": "2026-10-31"
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02",
+          "margin": -4
         },
-        "source": "site"
+        "source": "NYT"
       }
     }
   ],
@@ -1040,7 +1041,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-30T19:33:08.744Z",
+    "updated": "2026-12-31T00:42:08.646Z",
     "day": [],
     "week": []
   },
@@ -1071,7 +1072,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-30T19:33:08.751Z",
+    "kalshiUpdated": "2026-12-31T00:42:08.651Z",
     "nytUpdated": "2026-12-30T19:44:18.030Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
