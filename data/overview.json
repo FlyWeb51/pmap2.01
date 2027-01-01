@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:05:52.454Z",
+  "generatedAt": "2027-01-01T18:53:56.549Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -39,27 +39,10 @@
       "D": 34,
       "R": 31
     },
-    "expectedD": 49,
-    "expectedR": 51,
+    "expectedD": 48,
+    "expectedR": 52,
     "dNetNeeded": 4,
     "races": [
-      {
-        "state": "AK",
-        "name": "Alaska",
-        "incumbent": "Dan Sullivan",
-        "holder": "R",
-        "special": false,
-        "kalshiD": 0.9990000000000001,
-        "nyt": {
-          "averageMargin": 1.1,
-          "averagePolls": 8,
-          "latest": {
-            "pollster": "InsiderAdvantage missed 2024 by 1.9 pts In average (final round)",
-            "endDate": "2026-11-01"
-          },
-          "source": "site"
-        }
-      },
       {
         "state": "ME",
         "name": "Maine",
@@ -317,6 +300,23 @@
         "special": false,
         "kalshiD": null,
         "nyt": null
+      },
+      {
+        "state": "AK",
+        "name": "Alaska",
+        "incumbent": "Dan Sullivan",
+        "holder": "R",
+        "special": false,
+        "kalshiD": null,
+        "nyt": {
+          "averageMargin": 1.1,
+          "averagePolls": 8,
+          "latest": {
+            "pollster": "InsiderAdvantage missed 2024 by 1.9 pts In average (final round)",
+            "endDate": "2026-11-01"
+          },
+          "source": "site"
+        }
       },
       {
         "state": "IA",
@@ -648,7 +648,7 @@
         },
         {
           "atLeast": 12,
-          "pct": 98.5
+          "pct": 99
         },
         {
           "atLeast": 13,
@@ -668,7 +668,7 @@
         },
         {
           "atLeast": 14.3,
-          "pct": 11.5
+          "pct": 12.5
         },
         {
           "atLeast": 14.4,
@@ -692,7 +692,7 @@
         }
       ]
     },
-    "fetchedAt": "2027-01-01T11:05:52.309Z"
+    "fetchedAt": "2027-01-01T18:53:56.448Z"
   },
   "markets": {
     "blueWave": null,
@@ -702,57 +702,19 @@
   },
   "governors": [
     {
-      "state": "AR",
-      "name": "Arkansas",
-      "kalshiD": 0.02,
-      "holder": "R",
-      "incumbent": "Sarah Huckabee Sanders",
-      "flip": false,
-      "dem": "Fred Love",
-      "rep": "Sarah Huckabee Sanders",
-      "poll": {
-        "averageMargin": -19,
-        "averagePolls": 1,
-        "latest": {
-          "pollster": "Hendrix College",
-          "endDate": "2026-10-13"
-        },
-        "source": "site"
-      }
-    },
-    {
-      "state": "CO",
-      "name": "Colorado",
-      "kalshiD": 0.987,
+      "state": "CT",
+      "name": "Connecticut",
+      "kalshiD": 0.998,
       "holder": "D",
-      "incumbent": "Jared Polis",
+      "incumbent": "Ned Lamont",
       "flip": false,
-      "dem": "Phil Weiser",
-      "rep": "Victor Marx",
+      "dem": "Ned Lamont",
+      "rep": "Ryan Fazio",
       "poll": {
-        "averageMargin": 17.4,
-        "averagePolls": 2,
+        "averageMargin": 19,
+        "averagePolls": 5,
         "latest": {
-          "pollster": "Research Co.",
-          "endDate": "2026-11-02"
-        },
-        "source": "site"
-      }
-    },
-    {
-      "state": "CA",
-      "name": "California",
-      "kalshiD": 0.992,
-      "holder": "D",
-      "incumbent": "Gavin Newsom",
-      "flip": false,
-      "dem": "Xavier Becerra",
-      "rep": "Steve Hilton",
-      "poll": {
-        "averageMargin": 23.7,
-        "averagePolls": 8,
-        "latest": {
-          "pollster": "ActiVote",
+          "pollster": "University of New Hampshire",
           "endDate": "2026-10-31"
         },
         "source": "site"
@@ -918,7 +880,7 @@
         "expected": -3.3,
         "pollMargin": 1.1,
         "overUnder": 4.4,
-        "kalshiD": 0.9990000000000001
+        "kalshiD": null
       },
       {
         "state": "OH",
@@ -1040,25 +1002,16 @@
     ]
   },
   "movers": {
-    "updated": "2027-01-01T11:05:52.319Z",
+    "updated": "2027-01-01T18:53:56.457Z",
     "day": [],
     "week": []
   },
-  "flips": [
-    {
-      "chamber": "Senate",
-      "id": "AK",
-      "holder": "R",
-      "incumbent": "Dan Sullivan",
-      "favored": "D",
-      "prob": 100
-    }
-  ],
+  "flips": [],
   "flipCounts": {
     "houseDtoR": 0,
     "houseRtoD": 0,
     "senateDtoR": 0,
-    "senateRtoD": 1,
+    "senateRtoD": 0,
     "govRtoD": 0,
     "govDtoR": 0
   },
@@ -1071,7 +1024,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2027-01-01T11:05:52.326Z",
+    "kalshiUpdated": "2027-01-01T18:53:56.462Z",
     "nytUpdated": "2027-01-01T07:17:04.304Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
