@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:17:04.783Z",
+  "generatedAt": "2027-01-01T11:05:52.454Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -636,15 +636,15 @@
         },
         {
           "atLeast": 9,
-          "pct": 99
+          "pct": 98.5
         },
         {
           "atLeast": 10,
-          "pct": 99
+          "pct": 98.5
         },
         {
           "atLeast": 11,
-          "pct": 98.5
+          "pct": 98
         },
         {
           "atLeast": 12,
@@ -692,7 +692,7 @@
         }
       ]
     },
-    "fetchedAt": "2027-01-01T02:46:07.021Z"
+    "fetchedAt": "2027-01-01T11:05:52.309Z"
   },
   "markets": {
     "blueWave": null,
@@ -702,39 +702,58 @@
   },
   "governors": [
     {
-      "state": "CT",
-      "name": "Connecticut",
-      "kalshiD": 0.998,
-      "holder": "D",
-      "incumbent": "Ned Lamont",
+      "state": "AR",
+      "name": "Arkansas",
+      "kalshiD": 0.02,
+      "holder": "R",
+      "incumbent": "Sarah Huckabee Sanders",
       "flip": false,
-      "dem": "Ned Lamont",
-      "rep": "Ryan Fazio",
+      "dem": "Fred Love",
+      "rep": "Sarah Huckabee Sanders",
       "poll": {
-        "averageMargin": 19,
-        "averagePolls": 5,
+        "averageMargin": -19,
+        "averagePolls": 1,
         "latest": {
-          "pollster": "University of New Hampshire",
-          "endDate": "2026-10-31"
+          "pollster": "Hendrix College",
+          "endDate": "2026-10-13"
         },
         "source": "site"
       }
     },
     {
-      "state": "FL",
-      "name": "Florida",
-      "kalshiD": 0.002,
-      "holder": "R",
-      "incumbent": "Ron DeSantis",
+      "state": "CO",
+      "name": "Colorado",
+      "kalshiD": 0.987,
+      "holder": "D",
+      "incumbent": "Jared Polis",
       "flip": false,
-      "dem": "David Jolly",
-      "rep": "Byron Donalds",
+      "dem": "Phil Weiser",
+      "rep": "Victor Marx",
       "poll": {
-        "averageMargin": -4.1,
-        "averagePolls": 21,
+        "averageMargin": 17.4,
+        "averagePolls": 2,
         "latest": {
           "pollster": "Research Co.",
           "endDate": "2026-11-02"
+        },
+        "source": "site"
+      }
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "kalshiD": 0.992,
+      "holder": "D",
+      "incumbent": "Gavin Newsom",
+      "flip": false,
+      "dem": "Xavier Becerra",
+      "rep": "Steve Hilton",
+      "poll": {
+        "averageMargin": 23.7,
+        "averagePolls": 8,
+        "latest": {
+          "pollster": "ActiVote",
+          "endDate": "2026-10-31"
         },
         "source": "site"
       }
@@ -1021,7 +1040,7 @@
     ]
   },
   "movers": {
-    "updated": "2027-01-01T02:46:07.030Z",
+    "updated": "2027-01-01T11:05:52.319Z",
     "day": [],
     "week": []
   },
@@ -1052,7 +1071,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2027-01-01T02:46:07.036Z",
+    "kalshiUpdated": "2027-01-01T11:05:52.326Z",
     "nytUpdated": "2027-01-01T07:17:04.304Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
