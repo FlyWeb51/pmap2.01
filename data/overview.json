@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:54:03.674Z",
+  "generatedAt": "2027-01-01T02:46:07.128Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -672,7 +672,7 @@
         },
         {
           "atLeast": 14.2,
-          "pct": 95
+          "pct": 94.5
         },
         {
           "atLeast": 14.3,
@@ -700,7 +700,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-31T21:54:03.577Z"
+    "fetchedAt": "2027-01-01T02:46:07.021Z"
   },
   "markets": {
     "blueWave": null,
@@ -710,42 +710,42 @@
   },
   "governors": [
     {
-      "state": "CO",
-      "name": "Colorado",
-      "kalshiD": 0.987,
+      "state": "CT",
+      "name": "Connecticut",
+      "kalshiD": 0.998,
       "holder": "D",
-      "incumbent": "Jared Polis",
+      "incumbent": "Ned Lamont",
       "flip": false,
-      "dem": "Phil Weiser",
-      "rep": "Victor Marx",
+      "dem": "Ned Lamont",
+      "rep": "Ryan Fazio",
       "poll": {
-        "averageMargin": 15,
+        "averageMargin": 19,
+        "averagePolls": 5,
+        "latest": {
+          "pollster": "University of New Hampshire",
+          "endDate": "2026-10-31"
+        },
+        "source": "site"
+      }
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "kalshiD": 0.002,
+      "holder": "R",
+      "incumbent": "Ron DeSantis",
+      "flip": false,
+      "dem": "David Jolly",
+      "rep": "Byron Donalds",
+      "poll": {
+        "averageMargin": -4,
         "averagePolls": 1,
         "latest": {
           "pollster": "Research Co.",
           "endDate": "2026-11-02",
-          "margin": 15
+          "margin": -4
         },
         "source": "NYT"
-      }
-    },
-    {
-      "state": "ME",
-      "name": "Maine",
-      "kalshiD": 0.993,
-      "holder": "D",
-      "incumbent": "Janet Mills",
-      "flip": false,
-      "dem": "Hannah Pingree",
-      "rep": "Robert Charles",
-      "poll": {
-        "averageMargin": 10.1,
-        "averagePolls": 14,
-        "latest": {
-          "pollster": "Emerson College",
-          "endDate": "2026-11-01"
-        },
-        "source": "site"
       }
     }
   ],
@@ -1030,7 +1030,7 @@
     ]
   },
   "movers": {
-    "updated": "2026-12-31T21:54:03.584Z",
+    "updated": "2027-01-01T02:46:07.030Z",
     "day": [],
     "week": []
   },
@@ -1061,7 +1061,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2026-12-31T21:54:03.590Z",
+    "kalshiUpdated": "2027-01-01T02:46:07.036Z",
     "nytUpdated": "2026-12-31T19:59:30.921Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
