@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:06:02.839Z",
+  "generatedAt": "2027-01-02T00:45:03.128Z",
   "electionDate": "2026-11-03",
   "house": {
     "current": {
@@ -636,15 +636,15 @@
         },
         {
           "atLeast": 9,
-          "pct": 98.5
+          "pct": 99
         },
         {
           "atLeast": 10,
-          "pct": 98.5
+          "pct": 99
         },
         {
           "atLeast": 11,
-          "pct": 98
+          "pct": 98.5
         },
         {
           "atLeast": 12,
@@ -692,7 +692,7 @@
         }
       ]
     },
-    "fetchedAt": "2027-01-01T18:53:56.448Z"
+    "fetchedAt": "2027-01-02T00:45:03.005Z"
   },
   "markets": {
     "blueWave": null,
@@ -702,20 +702,58 @@
   },
   "governors": [
     {
-      "state": "CT",
-      "name": "Connecticut",
-      "kalshiD": 0.998,
+      "state": "CO",
+      "name": "Colorado",
+      "kalshiD": 0.987,
       "holder": "D",
-      "incumbent": "Ned Lamont",
+      "incumbent": "Jared Polis",
       "flip": false,
-      "dem": "Ned Lamont",
-      "rep": "Ryan Fazio",
+      "dem": "Phil Weiser",
+      "rep": "Victor Marx",
       "poll": {
-        "averageMargin": 19,
-        "averagePolls": 5,
+        "averageMargin": 17.4,
+        "averagePolls": 2,
         "latest": {
-          "pollster": "University of New Hampshire",
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02"
+        },
+        "source": "site"
+      }
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "kalshiD": 0.992,
+      "holder": "D",
+      "incumbent": "Gavin Newsom",
+      "flip": false,
+      "dem": "Xavier Becerra",
+      "rep": "Steve Hilton",
+      "poll": {
+        "averageMargin": 23.7,
+        "averagePolls": 8,
+        "latest": {
+          "pollster": "ActiVote",
           "endDate": "2026-10-31"
+        },
+        "source": "site"
+      }
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "kalshiD": 0.002,
+      "holder": "R",
+      "incumbent": "Ron DeSantis",
+      "flip": false,
+      "dem": "David Jolly",
+      "rep": "Byron Donalds",
+      "poll": {
+        "averageMargin": -4.1,
+        "averagePolls": 21,
+        "latest": {
+          "pollster": "Research Co.",
+          "endDate": "2026-11-02"
         },
         "source": "site"
       }
@@ -1002,7 +1040,7 @@
     ]
   },
   "movers": {
-    "updated": "2027-01-01T18:53:56.457Z",
+    "updated": "2027-01-02T00:45:03.015Z",
     "day": [],
     "week": []
   },
@@ -1024,7 +1062,7 @@
     }
   ],
   "sources": {
-    "kalshiUpdated": "2027-01-01T18:53:56.462Z",
+    "kalshiUpdated": "2027-01-02T00:45:03.021Z",
     "nytUpdated": "2027-01-01T20:06:02.559Z",
     "nytAttribution": {
       "text": "Polling data: The New York Times, licensed CC BY 4.0",
